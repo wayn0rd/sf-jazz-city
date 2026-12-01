@@ -144,6 +144,22 @@
     "scraped_at": "2026-11-16T20:18:29.759079"
   },
   {
+    "title": "Liberty Ellman",
+    "date": "2016-03-20",
+    "time": null,
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "Liberty Ellman"
+    ],
+    "description": "Wednesday, December 16, 2026 @ 7pm",
+    "ticket_url": "https://keysjazzbistro.com/event/liberty-ellman-5/",
+    "price": "$30",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2025/06/Liberty.jpg?resize=341%2C512&ssl=1",
+    "scraped_at": "2026-12-01T14:53:52.085079"
+  },
+  {
     "title": "Wil Blades Trio ft. Otis McDonald",
     "date": "2017-11-03",
     "time": null,
@@ -269,7 +285,7 @@
     "status": null,
     "series": null,
     "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/01/Screenshot-2026-01-21-at-8.23.13-PM.png?resize=650%2C659&ssl=1",
-    "scraped_at": "2026-11-16T20:18:30.089054"
+    "scraped_at": "2026-12-01T14:53:51.755769"
   },
   {
     "title": "Noel Jewkes",
@@ -286,6 +302,22 @@
     "series": null,
     "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2024/02/Screenshot-2024-02-14-at-4.15.45%E2%80%AFPM.png?resize=650%2C381&ssl=1",
     "scraped_at": "2026-07-04T02:30:18.894532"
+  },
+  {
+    "title": "Mary Stallings",
+    "date": "2026-03-65",
+    "time": null,
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "Mary Stallings"
+    ],
+    "description": null,
+    "ticket_url": "https://keysjazzbistro.com/event/mary-stallings-29/",
+    "price": "$45",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2023/04/stallings_otc.jpg?resize=650%2C366&ssl=1",
+    "scraped_at": "2026-12-01T14:53:52.253194"
   },
   {
     "title": "DENNIS MITCHELTREE QUARTET",
@@ -8093,7 +8125,7 @@
     "status": null,
     "series": null,
     "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/01/Screenshot-2026-01-21-at-8.23.13-PM.png?resize=650%2C659&ssl=1",
-    "scraped_at": "2026-11-16T20:18:30.089052"
+    "scraped_at": "2026-12-01T14:53:51.755767"
   },
   {
     "title": "RICHIE RICH W/ LIVE BAND",
@@ -16221,7 +16253,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1793296873092-48NH08TQSWD3VI8A803B/MACY.+-+Chainlink+Press+Photo.jpg",
-    "scraped_at": "2026-11-16T20:18:20.137874"
+    "scraped_at": "2026-12-01T14:53:43.294104"
   },
   {
     "title": "\u201cFOG CITY FRIDAYS\u201d FEAT. FOG CITY SWING",
@@ -16237,7 +16269,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1709252267393-G47OWRPKCJXTVAWDHO0V/DSC_5066-1+%281%29.jpg",
-    "scraped_at": "2026-11-16T20:18:20.175519"
+    "scraped_at": "2026-12-01T14:53:43.328363"
   },
   {
     "title": "ZHENIIA",
@@ -16381,7 +16413,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1775072503309-YFLCDFYXT9JPSM9UI0LP/azure-mccall-copy-2.jpeg",
-    "scraped_at": "2026-11-16T20:18:20.053643"
+    "scraped_at": "2026-12-01T14:53:43.212749"
   },
   {
     "title": "LATE NIGHT SET: JACK RIORDAN",
@@ -16397,7 +16429,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1794075212995-AER48KF3PTW39ULTQ9JP/Jack+Riordan+Promo.JPG",
-    "scraped_at": "2026-11-16T20:18:20.101913"
+    "scraped_at": "2026-12-01T14:53:43.258995"
   },
   {
     "title": "Martin Luther McCoy",
@@ -16541,7 +16573,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1771362149528-DXAZJX5AB5Q4ONNJVB6K/Arthur+Khu+Promo.jpeg",
-    "scraped_at": "2026-11-16T20:18:20.017507"
+    "scraped_at": "2026-12-01T14:53:43.177245"
   },
   {
     "title": "LAS LOMAS HIGH SCHOOL",
@@ -16573,7 +16605,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1792704192615-I05S4VQN1FWGPUKBYXZW/230527-WJA-DawnClub-070.jpg",
-    "scraped_at": "2026-11-16T20:18:19.984311"
+    "scraped_at": "2026-12-01T14:53:43.144788"
   },
   {
     "title": "HERLIN RILEY",
@@ -16605,7 +16637,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1694150846728-TY0YHQCOLZ8U7H0K9V5A/Tomoko%2BFunaki%2B1%2B-%2Bbass.jpg",
-    "scraped_at": "2026-11-16T20:18:19.937588"
+    "scraped_at": "2026-12-01T14:53:43.112673"
   },
   {
     "title": "Closed for a Private Event",
@@ -16685,7 +16717,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1747869828200-3337SMX34GHF2Q6XGFOO/Collectivity+Promo+Shot+2019.jpg",
-    "scraped_at": "2026-11-16T20:18:19.899670"
+    "scraped_at": "2026-12-01T14:53:43.039523"
   },
   {
     "title": "Gabriel Schillinger-Hyman Trio Ft Tawanda",
@@ -16765,7 +16797,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1781988824783-8OJWMYLJL25JWVXYQNEB/Matt+Kesecker+Promo.jpg",
-    "scraped_at": "2026-11-16T20:18:19.827789"
+    "scraped_at": "2026-12-01T14:53:42.967747"
   },
   {
     "title": "\u201cFOG CITY FRIDAYS\u201d FEAT. FOG CITY SWING",
@@ -16781,7 +16813,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1709252267393-G47OWRPKCJXTVAWDHO0V/DSC_5066-1+%281%29.jpg",
-    "scraped_at": "2026-11-16T20:18:19.864088"
+    "scraped_at": "2026-12-01T14:53:43.003559"
   },
   {
     "title": "Kerry Politzer Quartet",
@@ -16909,7 +16941,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1710915755401-M13Y1HH6YXW87JO55DSJ/NTB+BSIDE+5.png",
-    "scraped_at": "2026-11-16T20:18:19.730440"
+    "scraped_at": "2026-12-01T14:53:42.873234"
   },
   {
     "title": "LATE NIGHT SET: JACK RIORDAN (COPY)",
@@ -16925,7 +16957,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1794075212995-AER48KF3PTW39ULTQ9JP/Jack+Riordan+Promo.JPG",
-    "scraped_at": "2026-11-16T20:18:19.779277"
+    "scraped_at": "2026-12-01T14:53:42.920659"
   },
   {
     "title": "Giulio Xavier Cetto Quintet",
@@ -17085,7 +17117,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1772751459236-KJU4HME18UFWRM6KPXRA/Andre+Sumelius+Promo.jpg",
-    "scraped_at": "2026-11-16T20:18:18.772306"
+    "scraped_at": "2026-12-01T14:53:42.836648"
   },
   {
     "title": "BRIAN CULBERTSON",
@@ -17117,7 +17149,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1792704293609-KACX0ZH7V02K2M4LPX0O/230527-WJA-DawnClub-069.jpg",
-    "scraped_at": "2026-11-16T20:18:18.815840"
+    "scraped_at": "2026-12-01T14:53:42.802496"
   },
   {
     "title": "SMITH DOBSON QUARTET",
@@ -17133,7 +17165,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1688151988670-GWZ3ZHMERPRUXE4POXGB/Smith+Dobson+Promo+pic.jpg",
-    "scraped_at": "2026-11-16T20:18:18.862474"
+    "scraped_at": "2026-12-01T14:53:42.770924"
   },
   {
     "title": "BRIAN CULBERTSON",
@@ -17181,7 +17213,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1695335564733-N26J7OMVTHLM1E0AOLB7/Jinx%2BJones%2BJazz%2BPromo%2B1.jpg",
-    "scraped_at": "2026-11-16T20:18:18.903125"
+    "scraped_at": "2026-12-01T14:53:42.735126"
   },
   {
     "title": "Pamela Rose & Wayne De La Cruz: Hammond Organ Party!",
@@ -17277,7 +17309,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1792704356848-ERCBDV980318DYR0VADS/230527-WJA-DawnClub-068.jpg",
-    "scraped_at": "2026-11-16T20:18:18.940174"
+    "scraped_at": "2026-12-01T14:53:42.697225"
   },
   {
     "title": "Marcus Shelby Quartet-A Keys Birthday Celebration!",
@@ -17405,7 +17437,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1709252267393-G47OWRPKCJXTVAWDHO0V/DSC_5066-1+%281%29.jpg",
-    "scraped_at": "2026-11-16T20:18:18.981338"
+    "scraped_at": "2026-12-01T14:53:42.664816"
   },
   {
     "title": "LATE NIGHT: LUKE WESTBROOK",
@@ -17421,7 +17453,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1747869473440-UBR9GPMXWXSN02M3QVQN/Luke+Westbrook+Promo.JPEG",
-    "scraped_at": "2026-11-16T20:18:19.032407"
+    "scraped_at": "2026-12-01T14:53:42.628043"
   },
   {
     "title": "Paula West-A Keys Birthday Celebration!",
@@ -17597,7 +17629,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1747869828200-3337SMX34GHF2Q6XGFOO/Collectivity+Promo+Shot+2019.jpg",
-    "scraped_at": "2026-11-16T20:18:19.076429"
+    "scraped_at": "2026-12-01T14:53:42.577798"
   },
   {
     "title": "LATE NIGHT SET: GAVIN HALORAN",
@@ -17613,7 +17645,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1790715465778-CBJEMTAUQ8P5SRGNGEHP/Gavin+Haloran+Promo.jpg",
-    "scraped_at": "2026-11-16T20:18:19.132652"
+    "scraped_at": "2026-12-01T14:53:42.541726"
   },
   {
     "title": "Kenny Washington Quartet-A Keys Birthday Celebration!",
@@ -17805,7 +17837,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1758594491014-PXK6P5I7XE40UEFJM7XN/Silver+Bell+Jazz+Band.jpg",
-    "scraped_at": "2026-11-16T20:18:19.175134"
+    "scraped_at": "2026-12-01T14:53:42.494403"
   },
   {
     "title": "GAVIN HALORAN BAND",
@@ -17821,7 +17853,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1792704018687-Z0P5OEYNKMQSWW7KCW9B/Gavin+Haloran+Promo.jpg",
-    "scraped_at": "2026-11-16T20:18:19.212895"
+    "scraped_at": "2026-12-01T14:53:42.454469"
   },
   {
     "title": "IRISH CHRISTMAS IN AMERICA",
@@ -17853,7 +17885,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1776377026559-3OSA5G78ERIP101LSEIA/Screenshot+2026-04-16+at+3.03.07%E2%80%AFPM.png",
-    "scraped_at": "2026-11-16T20:18:19.254433"
+    "scraped_at": "2026-12-01T14:53:42.418816"
   },
   {
     "title": "Patrick Wolff\u2019s \u201cSwinging Organ\u201d Quartet",
@@ -17890,18 +17922,18 @@
   {
     "title": "CLOSED FOR THANKSGIVING",
     "date": "2026-11-26",
-    "time": null,
-    "venue": "Keys Jazz Bistro",
+    "time": "5:00\u202fPM",
+    "venue": "Dawn Club",
     "artists": [
       "CLOSED FOR THANKSGIVING"
     ],
-    "description": "Thursday, November 26, 2026 @ 5pm",
-    "ticket_url": "https://keysjazzbistro.com/event/closed-for-thanksgiving-2/",
+    "description": null,
+    "ticket_url": "https://www.dawnclub.com/music/closed-for-a-private-event-35f2f-wzyan-s55l9-6p9xk-cegh4-akynk-yehpj-kdlha-l3sen-j7ew4-zzpc6-w84de",
     "price": null,
     "status": null,
     "series": null,
-    "image_url": null,
-    "scraped_at": "2026-11-16T20:18:29.866671"
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1792704192615-I05S4VQN1FWGPUKBYXZW/230527-WJA-DawnClub-070.jpg",
+    "scraped_at": "2026-12-01T14:53:42.383167"
   },
   {
     "title": "Closed for the Holiday",
@@ -17965,7 +17997,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1708127155823-PAUUT8OOSPKVCJHQXAO7/Oaklando+Promo.JPG",
-    "scraped_at": "2026-11-16T20:18:19.332057"
+    "scraped_at": "2026-12-01T14:53:42.349467"
   },
   {
     "title": "LATE NIGHT SET: MAX EHRHARDT",
@@ -17981,7 +18013,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1746395242400-1VSR2YA7MF7WL7FJBYBT/Max+Ehrhardt+Promo+%281%29.JPG",
-    "scraped_at": "2026-11-16T20:18:19.389270"
+    "scraped_at": "2026-12-01T14:53:42.314196"
   },
   {
     "title": "\u201cEmily Day & Cosmo Alleycats\u201d",
@@ -18109,7 +18141,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1745545969809-7DUXQPYB4MOHXA2CHHYH/Adam+Klipple+Promo.JPG",
-    "scraped_at": "2026-11-16T20:18:19.434650"
+    "scraped_at": "2026-12-01T14:53:42.266437"
   },
   {
     "title": "LATE NIGHT: JC GRADY TRIO",
@@ -18125,7 +18157,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1777749388473-DRHQ9DD8CO1UCBHB38GM/Screenshot+2026-05-02+at+12.16.13%E2%80%AFPM.png",
-    "scraped_at": "2026-11-16T20:18:19.488157"
+    "scraped_at": "2026-12-01T14:53:42.229809"
   },
   {
     "title": "Lavay Smith & Her Red Hot Skillet Lickers",
@@ -18288,6 +18320,22 @@
     "scraped_at": "2026-11-16T20:18:19.524453"
   },
   {
+    "title": "CLOSED FOR PRIVATE EVENT",
+    "date": "2026-11-30",
+    "time": "5:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "CLOSED FOR PRIVATE EVENT"
+    ],
+    "description": null,
+    "ticket_url": "https://www.dawnclub.com/music/closed-for-a-private-event-35f2f-wzyan-s55l9-6p9xk-cegh4-akynk-yehpj-kdlha-l3sen-j7ew4-zc7nw-s5b7n-y9mhn",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/a65069ee-7749-47af-a549-5c58d7f5b016/2023.05.21+Dawn+Club_Pre+Opening_Joseph+Weaver_8871.jpg",
+    "scraped_at": "2026-12-01T14:53:42.181106"
+  },
+  {
     "title": "Jazz Mafia: Cannonball Show",
     "date": "2026-11-60",
     "time": null,
@@ -18304,6 +18352,22 @@
     "scraped_at": "2026-08-27T09:13:03.418392"
   },
   {
+    "title": "FAULT LINE TRIO",
+    "date": "2026-12-01",
+    "time": "8:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "FAULT LINE TRIO"
+    ],
+    "description": "Fault Line Trio is one of the Bay Area\u2019s most dynamic and innovative crossover jazz projects! Swing, R&B, and sophisticated grooves. Featuring Jay Sanders - piano and keys, Lukas Vesely - bass, and Brian Fishler - drums.",
+    "ticket_url": "https://www.dawnclub.com/music/fault-line-trio-2-6n78a-5ahn3-f9mtk-6j3g4-ffwlm-a44l6-82gjh-yj9t8-zea6k-w5ch2-ta6x8-36wkr-ys5kd-fmb6g-ml3rc-p7wjc-9hjmx-rg688-63d6z",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1710915942612-QA3C5BPIYJRKZQTK0K22/Fault+Line+promo.JPEG",
+    "scraped_at": "2026-12-01T14:53:41.190704"
+  },
+  {
     "title": "THE BAD PLUS",
     "date": "2026-12-02",
     "time": "7:30 PM",
@@ -18317,7 +18381,7 @@
     "status": "Almost Sold Out",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/r0xh2h1p/s2627_hero_thebadplus.jpg?rxy=0.5207075585055813,0.1670699329831032&v=1dced25562af160&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:58.885169"
+    "scraped_at": "2026-12-01T14:53:13.004818"
   },
   {
     "title": "ISAIAH SHARKEY",
@@ -18333,7 +18397,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/2960/isaiah-sharkey-copy.jpg",
-    "scraped_at": "2026-11-16T20:18:40.696520"
+    "scraped_at": "2026-12-01T14:54:01.137945"
   },
   {
     "title": "The Nick Rossi Quartet",
@@ -18349,7 +18413,7 @@
     "status": null,
     "series": null,
     "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/01/nick-r.jpg?resize=365%2C512&ssl=1",
-    "scraped_at": "2026-11-16T20:18:30.067081"
+    "scraped_at": "2026-12-01T14:53:51.732211"
   },
   {
     "title": "Tomoko Funaki Hard Bop Collective",
@@ -18365,7 +18429,39 @@
     "status": null,
     "series": null,
     "image_url": null,
-    "scraped_at": "2026-11-16T20:18:39.933571"
+    "scraped_at": "2026-12-01T14:53:59.779808"
+  },
+  {
+    "title": "The Soul Sessions 12/2: LJ Holoman, Dante \"Taz\" Robinson, Michael \"Tiny\" Lindsey",
+    "date": "2026-12-02",
+    "time": "7:00 PM",
+    "venue": "Black Cat SF",
+    "artists": [
+      "The Soul Sessions 12/2: LJ Holoman, Dante \"Taz\" Robinson, Michael \"Tiny\" Lindsey"
+    ],
+    "description": "<p>Tickets: $15.50 - $25.50</p><p>7:00 show: Doors @ 6:00</p><p>\n</p><p><em>Where groove meets spirit\u2014an intimate Wednesday-night collision of jazz, soul, gospel, funk, and R&amp;B.</em></p><p>\n</p><p><strong>JaZzLine INSTITUTE Presents The Soul Sessions</strong></p><p>\n</p><p>The Soul Sessions bring some of the Bay Area\u2019s finest musicians together for a weekly night built around deep groove, soulful improvisation, and the energy that happens when world-class players meet in an intimate room....",
+    "ticket_url": "https://blackcatsf.turntabletickets.com/shows/13270/?date=2026-12-02",
+    "price": "$9.50 - $44.50",
+    "status": null,
+    "series": null,
+    "image_url": "https://assets-prod.turntabletickets.com/media/blackcatsf/show-13270/The-Soul-Sessions-12-2.jpg-rectSm.webp?version=fb186b63",
+    "scraped_at": "2026-12-01T14:53:35.973040"
+  },
+  {
+    "title": "SHELDON ALEXANDER",
+    "date": "2026-12-02",
+    "time": "8:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "SHELDON ALEXANDER"
+    ],
+    "description": "Sheldon Alexander is a professional drummer, educator, and composer from the bay area that specializes in Jazz, R&B, Funk, Soul and other Afro-Rooted genres. With his strong musical background, he received his undergraduate degree from the prestigious California Jazz Conservatory in Berkley, California. Through dedication, passion, and an unwavering commitment to his craft, Sheldon has carved out a place for himself in the Bay Area music.",
+    "ticket_url": "https://www.dawnclub.com/music/sheldon-alexander-trio-1-dnxr3-28rxg-f29g7-a3936-h2h5z-7erkx-t3rna-9ezay-dnb3t-dm3g8",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1745648839246-0BYUWP5A3P5JQVUGQ1ZA/image+2.JPG",
+    "scraped_at": "2026-12-01T14:53:41.235361"
   },
   {
     "title": "JAKE SHIMABUKURO",
@@ -18381,7 +18477,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/oiel00yz/s2627_hero_jakeshimabukuro.jpg?rxy=0.5596234224078246,0.3160857632540725&v=1dced2567cc7e20&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:58.981981"
+    "scraped_at": "2026-12-01T14:53:13.100867"
   },
   {
     "title": "SYLVIA ANDERSON FEAT DARREL WALLS AND MUSIC DIRECTOR CARL WHEELER",
@@ -18397,7 +18493,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3041/sylvia--darrel-promo-pic-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.696537"
+    "scraped_at": "2026-12-01T14:54:01.137999"
   },
   {
     "title": "LAU NOAH & ADAM NEELY",
@@ -18410,10 +18506,10 @@
     "description": null,
     "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/lau-noah-adam-neely/",
     "price": null,
-    "status": null,
+    "status": "Almost Sold Out",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/amybbnds/s2627_hero_jhl_launoahadamneely.jpg?rxy=0.5251978504943017,0.22028987236559222&v=1dd60980c1dfbd0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:58.938817"
+    "scraped_at": "2026-12-01T14:53:13.047741"
   },
   {
     "title": "Jules Broussard",
@@ -18429,7 +18525,7 @@
     "status": null,
     "series": null,
     "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/01/Screenshot-2026-01-21-at-8.23.13-PM.png?resize=650%2C659&ssl=1",
-    "scraped_at": "2026-11-16T20:18:30.089045"
+    "scraped_at": "2026-12-01T14:53:51.755761"
   },
   {
     "title": "Philippe Vieux Quartet",
@@ -18445,7 +18541,39 @@
     "status": null,
     "series": null,
     "image_url": null,
-    "scraped_at": "2026-11-16T20:18:39.961418"
+    "scraped_at": "2026-12-01T14:53:59.808572"
+  },
+  {
+    "title": "The Fault Line Trio with Jay Sanders",
+    "date": "2026-12-03",
+    "time": "9:15 PM",
+    "venue": "Black Cat SF",
+    "artists": [
+      "The Fault Line Trio with Jay Sanders"
+    ],
+    "description": "<p>Tickets: $20 , $30 , $40 , $50</p><p>(price includes $5.50 processing and ticketing fee)</p><p>\n</p><p>7:00 show: Doors @ 6:00</p><p>9:15 show: Bar @ 6:00, Doors @ 8:30</p><p>\n</p><p><em>Groove-forward modern jazz where fusion, soul, and sharp improvisation meet.</em></p><p>\n</p><p>San Francisco\u2019s Fault Line Trio brings a sleek, rhythm-driven sound built on sophisticated grooves, deep pocket, and adventurous interplay. Led by keyboardist and trumpeter Jay Sanders, the group moves easily be...",
+    "ticket_url": "https://blackcatsf.turntabletickets.com/shows/13608/?date=2026-12-03",
+    "price": "$14.50 - $44.50",
+    "status": null,
+    "series": null,
+    "image_url": "https://assets-prod.turntabletickets.com/media/blackcatsf/show-13608/BackStairs-01_LR_(1).jpg-rectSm.webp?version=d3c038ae",
+    "scraped_at": "2026-12-01T14:53:35.973078"
+  },
+  {
+    "title": "CLOSED FOR PRIVATE EVENT",
+    "date": "2026-12-03",
+    "time": "5:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "CLOSED FOR PRIVATE EVENT"
+    ],
+    "description": null,
+    "ticket_url": "https://www.dawnclub.com/music/closed-for-a-private-event-35f2f-wzyan-s55l9-6p9xk-cegh4-akynk-yehpj-kdlha-l3sen-j7ew4-zc7nw-s5b7n",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1792704703024-8ZI40K3QXLWGII9F1ECX/230527-WJA-DawnClub-024.jpg",
+    "scraped_at": "2026-12-01T14:53:41.277303"
   },
   {
     "title": "Dani & Debora Gurgel Quarteto feat. Sandy Cressman & Natalie Cressman",
@@ -18477,7 +18605,7 @@
     "status": "Live and Streaming",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/oiel00yz/s2627_hero_jakeshimabukuro.jpg?rxy=0.5596234224078246,0.3160857632540725&v=1dced2567cc7e20&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:59.121015"
+    "scraped_at": "2026-12-01T14:53:13.233572"
   },
   {
     "title": "DEMOLA THE VIOLINIST",
@@ -18488,12 +18616,12 @@
       "DEMOLA THE VIOLINIST"
     ],
     "description": null,
-    "ticket_url": "https://www.etix.com/ticket/p/32249244/demola-the-violinist-fri12426-oakland-yoshis",
+    "ticket_url": "https://yoshis.com/events/sold-out/demola-the-violinist-6/detail",
     "price": null,
-    "status": null,
+    "status": "Sold Out",
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/2946/demola-promo-pic-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.696568"
+    "scraped_at": "2026-12-01T14:54:01.138062"
   },
   {
     "title": "KASSA OVERALL",
@@ -18509,7 +18637,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/plfhvd3f/s2627_hero_edu_songwriting-kassaoverall.jpg?rxy=0.6524227901747126,0.3480177268835659&v=1dcf8272625d9a0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:59.081891"
+    "scraped_at": "2026-12-01T14:53:13.187866"
   },
   {
     "title": "Suzanna Smith",
@@ -18525,7 +18653,7 @@
     "status": null,
     "series": null,
     "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2025/09/SuzannaSmith-16-hi-res.jpg?resize=650%2C975&ssl=1",
-    "scraped_at": "2026-11-16T20:18:30.112119"
+    "scraped_at": "2026-12-01T14:53:51.782311"
   },
   {
     "title": "AgapeSoul",
@@ -18541,7 +18669,7 @@
     "status": null,
     "series": null,
     "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2025/05/AgapeSoul.jpg?resize=342%2C512&ssl=1",
-    "scraped_at": "2026-11-16T20:18:30.133113"
+    "scraped_at": "2026-12-01T14:53:51.804729"
   },
   {
     "title": "Huney Knuckles!",
@@ -18573,12 +18701,60 @@
     "status": null,
     "series": null,
     "image_url": null,
-    "scraped_at": "2026-11-16T20:18:39.990266"
+    "scraped_at": "2026-12-01T14:53:59.838506"
+  },
+  {
+    "title": "A CHARLIE BROWN CHRISTMAS: Vince Guaraldi Tribute",
+    "date": "2026-12-04",
+    "time": "9:30 PM",
+    "venue": "Black Cat SF",
+    "artists": [
+      "A CHARLIE BROWN CHRISTMAS: Vince Guaraldi Tribute"
+    ],
+    "description": "<p>Tickets: $20 , $40 , $50 , $60</p><p>(price includes $5.50 processing and ticketing fee)</p><p>\n</p><p>7:00 show: Doors @ 6:00</p><p>9:30 show: Bar @ 6:00, Doors @ 8:45</p><p>\n</p><p><em>Warm, swinging holiday jazz celebrating the timeless music of Vince Guaraldi and A Charlie Brown Christmas, performed by the Jaycie Grady Trio.</em></p><p>\n</p><p>Step into the season with the unmistakable sound of Vince Guaraldi - lyrical piano, gentle swing, cool West Coast jazz, and melodies that have b...",
+    "ticket_url": "https://blackcatsf.turntabletickets.com/shows/13836/?date=2026-12-04",
+    "price": "$19.50 - $54.50",
+    "status": null,
+    "series": null,
+    "image_url": "https://assets-prod.turntabletickets.com/media/blackcatsf/show-13836/charlie-brown.jpg-rectSm.webp?version=0c6583c1",
+    "scraped_at": "2026-12-01T14:53:35.973101"
+  },
+  {
+    "title": "VICTOR LITTLE'S BIG HIT",
+    "date": "2026-12-04",
+    "time": "8:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "VICTOR LITTLE'S BIG HIT"
+    ],
+    "description": "In a career that has spanned over 20 years, Victor Little has established himself as a consummate professional electric bassist, displaying impeccable time, taste, technique, and tone while playing in a wide spectrum of styles-from blues and jazz to Indian and flamenco music-with a long list of luminaries that includes Patti Austin, Billy Preston, Angela Bofill, James Carter, Charlie Musselwhite, and Booker T. Jones.",
+    "ticket_url": "https://www.dawnclub.com/music/victor-littles-big-hit-2-ngtpg-deed7-ayf54-sjsjx-mr49d-aznlz-246kb-k49na",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1737156811011-PO6VAJKXQG572K5R06EL/victorlittle+%281%29.jpeg",
+    "scraped_at": "2026-12-01T14:53:41.318281"
+  },
+  {
+    "title": "Big Knuckles!",
+    "date": "2026-12-04",
+    "time": "10:30 PM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Big Knuckles!"
+    ],
+    "description": "&lt;p&gt;Kelyn Crapp | Guitar Nico Colucci | Sax Kevin Wong | Bass Keys Kowan Turner | Drums&lt;/p&gt;\\n",
+    "ticket_url": "https://mrtipplessf.com/calendar/huney-knuckles-4/",
+    "price": "$15 \u2013 30",
+    "status": null,
+    "series": null,
+    "image_url": "https://mrtipplessf.com/wp-content/uploads/2019/12/Kevin-Wong-e1575794762532.jpg",
+    "scraped_at": "2026-12-01T14:53:59.144870"
   },
   {
     "title": "\"KEEP THE MAIN THING THE MAIN THING\" W/ KASSA OVERALL",
     "date": "2026-12-05",
-    "time": "10:30 AM",
+    "time": "11:00 AM",
     "venue": "SFJAZZ Center",
     "artists": [
       "\"KEEP THE MAIN THING THE MAIN THING\" W/ KASSA OVERALL"
@@ -18589,7 +18765,7 @@
     "status": "Member Discount",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/plfhvd3f/s2627_hero_edu_songwriting-kassaoverall.jpg?rxy=0.6524227901747126,0.3480177268835659&v=1dcf8272625d9a0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:59.204672"
+    "scraped_at": "2026-12-01T14:53:13.319711"
   },
   {
     "title": "JAKE SHIMABUKURO",
@@ -18605,23 +18781,23 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/oiel00yz/s2627_hero_jakeshimabukuro.jpg?rxy=0.5596234224078246,0.3160857632540725&v=1dced2567cc7e20&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:59.326418"
+    "scraped_at": "2026-12-01T14:53:13.441393"
   },
   {
     "title": "DEMOLA THE VIOLINIST",
     "date": "2026-12-05",
-    "time": "9:30 PM",
+    "time": "7:30 PM",
     "venue": "Yoshi's",
     "artists": [
       "DEMOLA THE VIOLINIST"
     ],
     "description": null,
-    "ticket_url": "https://www.etix.com/ticket/p/91220911/demola-the-violinist-sat12526-oakland-yoshis",
+    "ticket_url": "https://yoshis.com/events/sold-out/demola-the-violinist-6/detail",
     "price": null,
-    "status": null,
+    "status": "Sold Out",
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/2946/demola-promo-pic-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.696601"
+    "scraped_at": "2026-12-01T14:54:01.138115"
   },
   {
     "title": "LISTENING PARTY W/ JAKE SHIMABUKURO",
@@ -18637,7 +18813,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/oaunhmst/s2627_hero_lp_jakeshimabukuro.jpg?rxy=0.5984455107223058,0.1830442128942937&v=1dd65596647f730&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:59.244684"
+    "scraped_at": "2026-12-01T14:53:13.361008"
   },
   {
     "title": "KASSA OVERALL",
@@ -18653,7 +18829,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/plfhvd3f/s2627_hero_edu_songwriting-kassaoverall.jpg?rxy=0.6524227901747126,0.3480177268835659&v=1dcf8272625d9a0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:59.285788"
+    "scraped_at": "2026-12-01T14:53:13.401236"
   },
   {
     "title": "A Soulful Christmas Album Release Party The Dynamic Miss Faye Carol",
@@ -18669,7 +18845,7 @@
     "status": null,
     "series": null,
     "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/11/Keys-12-5-26-update.png?resize=650%2C813&ssl=1",
-    "scraped_at": "2026-11-16T20:18:30.153930"
+    "scraped_at": "2026-12-01T14:53:51.828617"
   },
   {
     "title": "Mikailo Kasha Trio",
@@ -18685,7 +18861,7 @@
     "status": null,
     "series": null,
     "image_url": null,
-    "scraped_at": "2026-11-16T20:18:40.048020"
+    "scraped_at": "2026-12-01T14:53:59.896018"
   },
   {
     "title": "Dandha Da Hora Quintet",
@@ -18701,7 +18877,71 @@
     "status": null,
     "series": null,
     "image_url": null,
-    "scraped_at": "2026-11-16T20:18:40.077711"
+    "scraped_at": "2026-12-01T14:53:59.925481"
+  },
+  {
+    "title": "A CHARLIE BROWN CHRISTMAS: Vince Guaraldi Tribute",
+    "date": "2026-12-05",
+    "time": "9:30 PM",
+    "venue": "Black Cat SF",
+    "artists": [
+      "A CHARLIE BROWN CHRISTMAS: Vince Guaraldi Tribute"
+    ],
+    "description": "<p>Tickets: $20 , $40 , $50 , $60</p><p>(price includes $5.50 processing and ticketing fee)</p><p>\n</p><p>7:00 show: Doors @ 6:00</p><p>9:30 show: Bar @ 6:00, Doors @ 8:45</p><p>\n</p><p><em>Warm, swinging holiday jazz celebrating the timeless music of Vince Guaraldi and A Charlie Brown Christmas, performed by the Jaycie Grady Trio.</em></p><p>\n</p><p>Step into the season with the unmistakable sound of Vince Guaraldi - lyrical piano, gentle swing, cool West Coast jazz, and melodies that have b...",
+    "ticket_url": "https://blackcatsf.turntabletickets.com/shows/13836/?date=2026-12-05",
+    "price": "$19.50 - $54.50",
+    "status": null,
+    "series": null,
+    "image_url": "https://assets-prod.turntabletickets.com/media/blackcatsf/show-13836/charlie-brown.jpg-rectSm.webp?version=0c6583c1",
+    "scraped_at": "2026-12-01T14:53:35.973119"
+  },
+  {
+    "title": "AZURE MCCALL",
+    "date": "2026-12-05",
+    "time": "8:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "AZURE MCCALL"
+    ],
+    "description": "McCall, Hawaii\u2019s first lady of jazz is a multi-award winning vocalist. She is heir to the vocal tradition of Sarah Vaughan, Carmen McRae and Ella Fitzgerald. Her warmth and sense of humor fuel every interpretation. After releasing her first CD \u2018Body and Soul\u2019 she was asked by the great bassist Ray Brown to be his vocalist on tour. Of course, she accepted, beginning an incredible jazz journey \u2013 school was in! Soon after, Azure became the first singer to work with Freddie Hubbard\u2019s band. Additiona",
+    "ticket_url": "https://www.dawnclub.com/music/1onhhsjq53k5uofqbb1g8sslma85s8-2h3mk-rjgry-xaype-sww2t-tcmx3-74f4w-lcnsj-m8whx-az7gp-ya2m7-gj62l-63p66",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1775072503309-YFLCDFYXT9JPSM9UI0LP/azure-mccall-copy-2.jpeg",
+    "scraped_at": "2026-12-01T14:53:41.358031"
+  },
+  {
+    "title": "Tiffany Austin- \u201cMiles, Mingus and Monk!",
+    "date": "2026-12-05",
+    "time": null,
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "Tiffany Austin- \u201cMiles, Mingus and Monk!"
+    ],
+    "description": "Saturday, December 5, 2026 @ 9pm",
+    "ticket_url": "https://keysjazzbistro.com/event/tiffany-austin-miles-mingus-and-monk/",
+    "price": "$40",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2024/06/Screenshot-2024-06-15-at-8.14.31%E2%80%AFPM.png?resize=650%2C523&ssl=1",
+    "scraped_at": "2026-12-01T14:53:51.852196"
+  },
+  {
+    "title": "Late Set: Simon Rowe Organ Trio",
+    "date": "2026-12-05",
+    "time": "10:30 PM",
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "Late Set: Simon Rowe Organ Trio"
+    ],
+    "description": "Saturday, December 5, 2026 @ 10:30pm",
+    "ticket_url": "https://keysjazzbistro.com/event/late-set-simon-rowe-organ-trio-76/",
+    "price": "$20",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2024/12/IMG_4773.jpeg?resize=650%2C978&ssl=1",
+    "scraped_at": "2026-12-01T14:53:51.875155"
   },
   {
     "title": "JAKE SHIMABUKURO",
@@ -18717,7 +18957,7 @@
     "status": "Almost Sold Out",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/oiel00yz/s2627_hero_jakeshimabukuro.jpg?rxy=0.5596234224078246,0.3160857632540725&v=1dced2567cc7e20&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:59.411018"
+    "scraped_at": "2026-12-01T14:53:13.520695"
   },
   {
     "title": "DEMOLA THE VIOLINIST",
@@ -18728,12 +18968,12 @@
       "DEMOLA THE VIOLINIST"
     ],
     "description": null,
-    "ticket_url": "https://www.etix.com/ticket/p/71877149/demola-the-violinist-sun12626-oakland-yoshis",
+    "ticket_url": "https://yoshis.com/events/sold-out/demola-the-violinist-6/detail",
     "price": null,
-    "status": null,
+    "status": "Sold Out",
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/2946/demola-promo-pic-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.696619"
+    "scraped_at": "2026-12-01T14:54:01.138139"
   },
   {
     "title": "AARON SHAW",
@@ -18749,7 +18989,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/iocg12sw/s2627_hero_aaronshaw.jpg?v=1dd5c9fa4e9e3d0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:59.451360"
+    "scraped_at": "2026-12-01T14:53:13.561755"
   },
   {
     "title": "Hella Fitzgerald feat.Lilan Kane",
@@ -18765,23 +19005,39 @@
     "status": null,
     "series": null,
     "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/05/HF-Keys-Promo-photo.png?resize=650%2C507&ssl=1",
-    "scraped_at": "2026-11-16T20:18:30.176834"
+    "scraped_at": "2026-12-01T14:53:51.901710"
   },
   {
     "title": "The Heeters",
     "date": "2026-12-06",
-    "time": "6:00 PM",
+    "time": "12:00 AM",
     "venue": "Mr. Tipple's",
     "artists": [
       "The Heeters"
     ],
-    "description": "&lt;p&gt;Tom Quell | Guitar Nadav Beary | Drums Lorenzo Loera | Keys Miles Blackwell | Bass Soul, R&amp;B and Funk from the Bay Area, California. Deep grooves, tight three-part harmonies, and songs that will uplift your spirit. The Heeters is comprised of Tom Quell (vocals/guitar), Nadav Beary (drums), and two members of The California Honeydrops [&hellip;]&lt;/p&gt;\\n",
-    "ticket_url": "https://mrtipplessf.com/calendar/the-heeters/2026-12-06/1/",
-    "price": "$15 \u2013 30",
+    "description": null,
+    "ticket_url": null,
+    "price": null,
     "status": null,
     "series": null,
-    "image_url": "https://mrtipplessf.com/wp-content/uploads/the-heeters-IMG_5256-scaled.jpg",
-    "scraped_at": "2026-11-16T20:18:38.139589"
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:53:59.955449"
+  },
+  {
+    "title": "A CHARLIE BROWN CHRISTMAS: Vince Guaraldi Tribute",
+    "date": "2026-12-06",
+    "time": "7:00 PM",
+    "venue": "Black Cat SF",
+    "artists": [
+      "A CHARLIE BROWN CHRISTMAS: Vince Guaraldi Tribute"
+    ],
+    "description": "<p>Tickets: $20 , $30 , $40 , $50</p><p>(price includes $5.50 processing and ticketing fee)</p><p>\n</p><p>7:00 show: Doors @ 6:00</p><p>9:15 show: Bar @ 6:00, Doors @ 8:30</p><p>\n</p><p><em>Warm, swinging holiday jazz celebrating the timeless music of Vince Guaraldi and A Charlie Brown Christmas, performed by the Jaycie Grady Trio.</em></p><p>\n</p><p>Step into the season with the unmistakable sound of Vince Guaraldi - lyrical piano, gentle swing, cool West Coast jazz, and melodies that have b...",
+    "ticket_url": "https://blackcatsf.turntabletickets.com/shows/13837/?date=2026-12-06",
+    "price": "$14.50 - $54.50",
+    "status": null,
+    "series": null,
+    "image_url": "https://assets-prod.turntabletickets.com/media/blackcatsf/show-13837/charlie-brown.jpg-rectSm.webp?version=19df95bd",
+    "scraped_at": "2026-12-01T14:53:35.973128"
   },
   {
     "title": "THE JAMES HUNTER SIX - OFF THE FENCE TOUR",
@@ -18813,7 +19069,23 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3037/jameshunterphotocreditjimherrington-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.696637"
+    "scraped_at": "2026-12-01T14:54:01.138163"
+  },
+  {
+    "title": "ARTHUR KHU QUINTET",
+    "date": "2026-12-07",
+    "time": "8:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "ARTHUR KHU QUINTET"
+    ],
+    "description": "Arthur Khu is a world-renowned pianist whose remarkable virtuosity and artistry draws inspiration from Keith Jarrett, Herbie Hancock and Wayne Shorter as well composers such as Chopin and Debussy. Collaborating with some of California\u2019s finest musicians, his music is always intense, emotional, and driving.",
+    "ticket_url": "https://www.dawnclub.com/music/u6c5l171gjfotudx46qt09ro9d8bo1-mxrc8-nc83h-p9s86-fff78",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1771362149528-DXAZJX5AB5Q4ONNJVB6K/Arthur+Khu+Promo.jpeg",
+    "scraped_at": "2026-12-01T14:53:41.391793"
   },
   {
     "title": "SPANISH HARLEM ORCHESTRA",
@@ -18824,12 +19096,28 @@
       "SPANISH HARLEM ORCHESTRA"
     ],
     "description": null,
-    "ticket_url": "https://www.etix.com/ticket/p/96384961/spanish-harlem-orchestra-tue12826-oakland-yoshis",
+    "ticket_url": "https://yoshis.com/events/sold-out/spanish-harlem-orchestra-4/detail",
+    "price": null,
+    "status": "Sold Out",
+    "series": null,
+    "image_url": "https://yoshis.com/userfiles/events/images/2888/spanish-harlem-orchestra.jpeg",
+    "scraped_at": "2026-12-01T14:54:01.138186"
+  },
+  {
+    "title": "PATRICK WOLFF QUARTET",
+    "date": "2026-12-08",
+    "time": "8:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "PATRICK WOLFF QUARTET"
+    ],
+    "description": "Patrick Wolff is a saxophone and clarinet player with a long history in the jazz scenes of New York City and San Francisco. He has performed or recorded with Albert \"Tootie\" Heath, Matt Wilson, Grant Stewart, Louis Moholo-Moholo, Dena Derose, and many other jazz greats. Since moving to San Francisco in 2009, Wolff has played and recorded regularly in the bands of Marcus Shelby, Richard Sears, Graham Connah, Adam Shulman, and Diana Gameros. Outside of the jazz world, he has had an eclectic mix of",
+    "ticket_url": "https://www.dawnclub.com/music/patrick-wolff-quartet-3-sbbl3-6t87h-zcwfr-n682d-dyl4j-rlcc4-hc4cs-2384d-gnhw5-zzp37-f24re-cg29c-47zsr-hyx7d-rkhb4-ksbt9-mtp5n-2243g-p7w29-cslxb-5d2ws",
     "price": null,
     "status": null,
     "series": null,
-    "image_url": "https://yoshis.com/userfiles/events/images/2888/spanish-harlem-orchestra.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.696651"
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1713749676210-0VAV56A7B9TXZW7661FF/DSC04504%281%29.jpg",
+    "scraped_at": "2026-12-01T14:53:41.428712"
   },
   {
     "title": "SPANISH HARLEM ORCHESTRA",
@@ -18845,7 +19133,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/2888/spanish-harlem-orchestra.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.696680"
+    "scraped_at": "2026-12-01T14:54:01.138232"
   },
   {
     "title": "Pamela Rose & Wayne De La Cruz: Hammond Organ Party!",
@@ -18861,7 +19149,39 @@
     "status": null,
     "series": null,
     "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/02/Screenshot-2026-02-28-at-11.09.09-AM.png?resize=650%2C701&ssl=1",
-    "scraped_at": "2026-11-16T20:18:30.196899"
+    "scraped_at": "2026-12-01T14:53:51.924412"
+  },
+  {
+    "title": "CLOSED FOR PRIVATE EVENT",
+    "date": "2026-12-09",
+    "time": "5:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "CLOSED FOR PRIVATE EVENT"
+    ],
+    "description": null,
+    "ticket_url": "https://www.dawnclub.com/music/closed-for-a-private-event-35f2f-wzyan-s55l9-6p9xk-cegh4-akynk-yehpj-kdlha-l3sen-j7ew4-zzpc6-lh37f",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1792704192615-I05S4VQN1FWGPUKBYXZW/230527-WJA-DawnClub-070.jpg",
+    "scraped_at": "2026-12-01T14:53:41.464979"
+  },
+  {
+    "title": "Izze Stein Trio",
+    "date": "2026-12-09",
+    "time": "12:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Izze Stein Trio"
+    ],
+    "description": null,
+    "ticket_url": null,
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:53:59.984896"
   },
   {
     "title": "DAVID BENOIT",
@@ -18877,7 +19197,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/2930/david-benoit-christmas-tribute-to-charlie-brown.jpg",
-    "scraped_at": "2026-11-16T20:18:40.696695"
+    "scraped_at": "2026-12-01T14:54:01.138255"
   },
   {
     "title": "CLOSED FOR PRIVATE EVENT",
@@ -18893,7 +19213,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1792704703024-8ZI40K3QXLWGII9F1ECX/230527-WJA-DawnClub-024.jpg",
-    "scraped_at": "2026-11-16T20:18:19.558133"
+    "scraped_at": "2026-12-01T14:53:41.502159"
   },
   {
     "title": "The Quintet of the Hot Club of San Francisco- celebrating 39 years!",
@@ -18909,7 +19229,23 @@
     "status": null,
     "series": null,
     "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/11/Le-Jazz-Hot_150-JPG-Hi-Res.jpeg?resize=650%2C813&ssl=1",
-    "scraped_at": "2026-11-16T20:18:30.216490"
+    "scraped_at": "2026-12-01T14:53:51.945652"
+  },
+  {
+    "title": "Closed for Private Event",
+    "date": "2026-12-10",
+    "time": "8:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Closed for Private Event"
+    ],
+    "description": null,
+    "ticket_url": "https://mrtipplessf.com/calendar/closed-for-private-event-3/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://mrtipplessf.com/wp-content/uploads/Closed-Sign-music-store.jpg",
+    "scraped_at": "2026-12-01T14:53:59.144898"
   },
   {
     "title": "KENNY GARRETT",
@@ -18922,10 +19258,10 @@
     "description": null,
     "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/kenny-garrett/",
     "price": null,
-    "status": "Live and Streaming",
+    "status": "Almost Sold Out",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/gtclmckw/s2627_hero_kennygarrett.jpg?rxy=0.5326816704755023,0.22028987236559222&v=1dced25785d5e30&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:59.571583"
+    "scraped_at": "2026-12-01T14:53:13.684427"
   },
   {
     "title": "CON FUNK SHUN",
@@ -18936,12 +19272,12 @@
       "CON FUNK SHUN"
     ],
     "description": null,
-    "ticket_url": "https://www.etix.com/ticket/p/80947151/con-funk-shun-fri121126-oakland-yoshis",
+    "ticket_url": "https://yoshis.com/events/sold-out/con-funk-shun-30/detail",
     "price": null,
-    "status": null,
+    "status": "Sold Out",
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/2985/confunkshun-group-christmas-2-copy.png",
-    "scraped_at": "2026-11-16T20:18:40.696733"
+    "scraped_at": "2026-12-01T14:54:01.138298"
   },
   {
     "title": "CHRISTIAN SANDS TRIO",
@@ -18957,7 +19293,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/deoe1a1k/s2627_hero_jhl_christiansands.jpg?rxy=0.47141697712475306,0.18570103867825657&v=1dd620dd4b4d2a0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:59.531360"
+    "scraped_at": "2026-12-01T14:53:13.643854"
   },
   {
     "title": "CLOSED FOR PRIVATE EVENT",
@@ -18973,7 +19309,7 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1792704743721-8LTQU3O4188LRE1H9PV8/230527-WJA-DawnClub-048.jpg",
-    "scraped_at": "2026-11-16T20:18:19.591630"
+    "scraped_at": "2026-12-01T14:53:41.539540"
   },
   {
     "title": "Jazz Mafia\u2019s Holiday Heist",
@@ -18989,7 +19325,39 @@
     "status": null,
     "series": null,
     "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/11/JM-xmas.png?resize=650%2C813&ssl=1",
-    "scraped_at": "2026-11-16T20:18:30.241050"
+    "scraped_at": "2026-12-01T14:53:51.970419"
+  },
+  {
+    "title": "\u201cColors\u201d by Christelle Durandy",
+    "date": "2026-12-11",
+    "time": "12:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "\u201cColors\u201d by Christelle Durandy"
+    ],
+    "description": null,
+    "ticket_url": null,
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:54:00.030871"
+  },
+  {
+    "title": "Lilan Kane!",
+    "date": "2026-12-11",
+    "time": "12:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Lilan Kane!"
+    ],
+    "description": null,
+    "ticket_url": null,
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:54:00.061259"
   },
   {
     "title": "ADAM SHULMAN TRIO PLAYS 'A CHARLIE BROWN CHRISTMAS'",
@@ -19002,10 +19370,10 @@
     "description": null,
     "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/adam-shulman-trio-charlie-brown-christmas/",
     "price": null,
-    "status": null,
+    "status": "Almost Sold Out",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/2ouirkvq/s2627_hero_adamshulmantrio.jpg?rxy=0.35905704691164736,0.4225256420190506&v=1dced258c80dae0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:59.728261"
+    "scraped_at": "2026-12-01T14:53:13.855319"
   },
   {
     "title": "FAMILY MATINEE W/ ADAM SHULMAN TRIO & THE SAN FRANCISCO GIRLS CHORUS",
@@ -19021,7 +19389,7 @@
     "status": "Family Matinee",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/2ylagxvw/s2627_hero_fm_adamshulmantrio.jpg?rxy=0.5207075585055813,0.1990018966125966&v=1dcf8019193a3a0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:59.648108"
+    "scraped_at": "2026-12-01T14:53:13.765027"
   },
   {
     "title": "CON FUNK SHUN",
@@ -19032,12 +19400,12 @@
       "CON FUNK SHUN"
     ],
     "description": null,
-    "ticket_url": "https://yoshis.com/events/buy-tickets/con-funk-shun-30/detail",
+    "ticket_url": "https://yoshis.com/events/sold-out/con-funk-shun-30/detail",
     "price": null,
     "status": "Sold Out",
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/2985/confunkshun-group-christmas-2-copy.png",
-    "scraped_at": "2026-11-16T20:18:40.696761"
+    "scraped_at": "2026-12-01T14:54:01.138341"
   },
   {
     "title": "CHRISTIAN SANDS TRIO",
@@ -19053,7 +19421,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/deoe1a1k/s2627_hero_jhl_christiansands.jpg?rxy=0.47141697712475306,0.18570103867825657&v=1dd620dd4b4d2a0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:59.689352"
+    "scraped_at": "2026-12-01T14:53:13.819731"
   },
   {
     "title": "CLOSED FOR PRIVATE EVENT",
@@ -19085,7 +19453,7 @@
     "status": null,
     "series": null,
     "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2024/08/Screenshot-2024-08-19-at-5.35.54%E2%80%AFPM.png?resize=650%2C808&ssl=1",
-    "scraped_at": "2026-11-16T20:18:30.272798"
+    "scraped_at": "2026-12-01T14:53:51.992612"
   },
   {
     "title": "Ritmo y Voz: Afro-Cuban Jazz Ignited",
@@ -19101,7 +19469,71 @@
     "status": null,
     "series": null,
     "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2025/03/kai.jpg?resize=512%2C512&ssl=1",
-    "scraped_at": "2026-11-16T20:18:30.293816"
+    "scraped_at": "2026-12-01T14:53:52.015578"
+  },
+  {
+    "title": "ADAM KLIPPLE SOUL JAZZ QUINTET",
+    "date": "2026-12-12",
+    "time": "8:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "ADAM KLIPPLE SOUL JAZZ QUINTET"
+    ],
+    "description": "Adam Klipple, who has been described as \"a standout pianist who has gone to school on McCoy Tyner and Cecil Taylor and earned his degree,\" plays piano, Hammond organ, sampler, and a variety of vintage keyboards. He currently is a member of the legendary jazz rock band Blood, Sweat & Tears. He also currently performs and records with jazz phenom Veronica Swift.",
+    "ticket_url": "https://www.dawnclub.com/music/adam-klipple-quartet-1-swwlf-2redx-gwtbp-9ak3n-p8442-jxlfs-nckgz-ykzks-tgb8m-rttcz-jbwpt-3bnnk-kw3np-mhbk9-2p9h4-ccrkp-tzpjk-cejr9-ln2wg-5pe6f-d22sw-whsmj-9rk74-663re-3pm9w-sral3-n9m5h-dm9pn-rzx7b",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1745545969809-7DUXQPYB4MOHXA2CHHYH/Adam+Klipple+Promo.JPG",
+    "scraped_at": "2026-12-01T14:53:41.580742"
+  },
+  {
+    "title": "Late Set: Simon Rowe Organ Trio",
+    "date": "2026-12-12",
+    "time": "10:30 PM",
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "Late Set: Simon Rowe Organ Trio"
+    ],
+    "description": "Saturday, December 12, 2026 @ 10:30pm",
+    "ticket_url": "https://keysjazzbistro.com/event/late-set-simon-rowe-organ-trio-78/",
+    "price": "$20",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2024/12/IMG_4773.jpeg?resize=650%2C978&ssl=1",
+    "scraped_at": "2026-12-01T14:53:52.037444"
+  },
+  {
+    "title": "Tony Peebles Quartet",
+    "date": "2026-12-12",
+    "time": "6:00 PM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Tony Peebles Quartet"
+    ],
+    "description": "&lt;p&gt;Greg Jacobs | Piano Isaac Coyle | Bass Mike Quigg | Drums Tony Peebles | Saxophone&lt;/p&gt;\\n",
+    "ticket_url": "https://mrtipplessf.com/calendar/tony-peebles-quartet/",
+    "price": "$15 \u2013 30",
+    "status": null,
+    "series": null,
+    "image_url": "https://mrtipplessf.com/wp-content/uploads/tony-peebles-photo.jpeg",
+    "scraped_at": "2026-12-01T14:53:59.144916"
+  },
+  {
+    "title": "Dame Drummer",
+    "date": "2026-12-12",
+    "time": "12:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Dame Drummer"
+    ],
+    "description": null,
+    "ticket_url": null,
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:54:00.121599"
   },
   {
     "title": "SFJAZZ HIGH SCHOOL ALL-STARS WINTER CONCERT",
@@ -19117,23 +19549,23 @@
     "status": "Student Discount",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/bp0lo3mv/s2627_edu_hero_hsas.jpg?rxy=0.4832884585995781,0.3054417753775747&v=1dd5c872e8f5a70&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:59.805328"
+    "scraped_at": "2026-12-01T14:53:13.935317"
   },
   {
     "title": "CON FUNK SHUN",
     "date": "2026-12-13",
-    "time": "9:00 PM",
+    "time": "7:00 PM",
     "venue": "Yoshi's",
     "artists": [
       "CON FUNK SHUN"
     ],
     "description": null,
-    "ticket_url": "https://www.etix.com/ticket/p/88918158/con-funk-shun-sun121326-oakland-yoshis",
+    "ticket_url": "https://yoshis.com/events/sold-out/con-funk-shun-30/detail",
     "price": null,
-    "status": null,
+    "status": "Sold Out",
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/2985/confunkshun-group-christmas-2-copy.png",
-    "scraped_at": "2026-11-16T20:18:40.696790"
+    "scraped_at": "2026-12-01T14:54:01.138385"
   },
   {
     "title": "Lara Louise",
@@ -19149,7 +19581,23 @@
     "status": null,
     "series": null,
     "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/01/Screenshot-2026-01-21-at-8.03.09-PM.png?resize=650%2C824&ssl=1",
-    "scraped_at": "2026-11-16T20:18:30.316925"
+    "scraped_at": "2026-12-01T14:53:52.061928"
+  },
+  {
+    "title": "Jason Gillenwater Quartet ft Armaan Mishra",
+    "date": "2026-12-13",
+    "time": "12:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Jason Gillenwater Quartet ft Armaan Mishra"
+    ],
+    "description": null,
+    "ticket_url": null,
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:54:00.153022"
   },
   {
     "title": "SFJAM: FREE COMMUNITY JAM SESSION: JAZZING UP THE HOLIDAYS",
@@ -19165,7 +19613,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/lorfghpu/s12_edu_meganav_sfjam.jpg?v=1dc4f2407b21300&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:59.847796"
+    "scraped_at": "2026-12-01T14:53:13.974659"
   },
   {
     "title": "MIKE STERN BAND",
@@ -19181,7 +19629,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3053/art7087-mike-stern---echoes-and-other-songs-cover-3000x3000-300dpi-rgb-copy.jpg",
-    "scraped_at": "2026-11-16T20:18:40.696804"
+    "scraped_at": "2026-12-01T14:54:01.138406"
   },
   {
     "title": "STELLA COLE",
@@ -19197,23 +19645,23 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/mabl5g13/s2627_hero_stellacole.jpg?rxy=0.5192107945093412,0.37462769657481043&v=1dced259cac9080&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:59.928366"
+    "scraped_at": "2026-12-01T14:53:14.056942"
   },
   {
     "title": "MIKE STERN BAND",
     "date": "2026-12-15",
-    "time": "7:30 PM",
+    "time": "9:30 PM",
     "venue": "Yoshi's",
     "artists": [
       "MIKE STERN BAND"
     ],
     "description": null,
-    "ticket_url": "https://www.etix.com/ticket/p/44965021/mike-stern-tue121526-oakland-yoshis",
+    "ticket_url": "https://www.etix.com/ticket/p/92707620/mike-stern-tue121526-oakland-yoshis",
     "price": null,
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3053/art7087-mike-stern---echoes-and-other-songs-cover-3000x3000-300dpi-rgb-copy.jpg",
-    "scraped_at": "2026-11-16T20:18:40.696833"
+    "scraped_at": "2026-12-01T14:54:01.138448"
   },
   {
     "title": "DTF: DEITCH, TEITEL, FRIBUSH",
@@ -19229,7 +19677,23 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/xjsd24ko/s2627_hero_jhl_deitchteitelfribush.jpg?rxy=0.4802949306070978,0.2841537996245791&v=1dd5cc08f1afe10&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:17:59.889075"
+    "scraped_at": "2026-12-01T14:53:14.019952"
+  },
+  {
+    "title": "SMITH DOBSON QUARTET",
+    "date": "2026-12-15",
+    "time": "8:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "SMITH DOBSON QUARTET"
+    ],
+    "description": "Drummer/Vibraphonist/Saxophonist Smith Dobson V has been performing in the Bay Area for nearly twenty years. Originally from Santa Cruz, Ca., Dobson is a member of an important Jazz family. His father, the late Smith Dobson IV, was a world renown Pianist and director of the Jazz series at the Garden City in San Jose for over twenty years, where he accompanied artists\u2019 like Art Pepper, Stan Getz, Bobby Hutcherson, Harold Land, Chet Baker, Red Norvo, Tal Farlow, and Lee Konitz, to name a few.",
+    "ticket_url": "https://www.dawnclub.com/music/smith-dobson-quartet-1-3fh4k-8ld8n-tr9pa-snsnd-jg8w7-44zfe-et9aw-msy26-cn6nw-hjsp2-xfapm-lzk6r-mpptl-p9kk3-xmppt-f2cs5-pz49s-k6zzf-2c696-zmbdm-f8stx",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1688151988670-GWZ3ZHMERPRUXE4POXGB/Smith+Dobson+Promo+pic.jpg",
+    "scraped_at": "2026-12-01T14:53:41.619079"
   },
   {
     "title": "THE QUEEN'S CARTOONISTS",
@@ -19245,7 +19709,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/yftjess4/s2627_hero_queenscartonists.jpg?rxy=0.5416622544529431,0.371966699605686&v=1dced25b78594b0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:00.051463"
+    "scraped_at": "2026-12-01T14:53:14.179458"
   },
   {
     "title": "MELBA'S KITCHEN",
@@ -19261,7 +19725,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3065/melba-headshot-irene-young.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.696847"
+    "scraped_at": "2026-12-01T14:54:01.138469"
   },
   {
     "title": "DTF: DEITCH, TEITEL, FRIBUSH",
@@ -19277,7 +19741,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/xjsd24ko/s2627_hero_jhl_deitchteitelfribush.jpg?rxy=0.4802949306070978,0.2841537996245791&v=1dd5cc08f1afe10&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:00.009760"
+    "scraped_at": "2026-12-01T14:53:14.137912"
   },
   {
     "title": "CLOSED FOR PRIVATE EVENT",
@@ -19293,7 +19757,39 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1792704847073-P6OFGFBJ4K0P502JAFX8/230527-WJA-DawnClub-009.jpg",
-    "scraped_at": "2026-11-16T20:18:19.658505"
+    "scraped_at": "2026-12-01T14:53:41.654332"
+  },
+  {
+    "title": "Liberty Ellman",
+    "date": "2026-12-16",
+    "time": null,
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "Liberty Ellman"
+    ],
+    "description": "Wednesday, December 16, 2026 @ 7pm",
+    "ticket_url": "https://keysjazzbistro.com/event/liberty-ellman-5/",
+    "price": "$30",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2025/06/Liberty.jpg?resize=341%2C512&ssl=1",
+    "scraped_at": "2026-12-01T14:53:52.085071"
+  },
+  {
+    "title": "Isabella Isherwood and her trio",
+    "date": "2026-12-16",
+    "time": "12:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Isabella Isherwood and her trio"
+    ],
+    "description": null,
+    "ticket_url": null,
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:54:00.188792"
   },
   {
     "title": "TRIBUTE TO EDDIE PALMIERI & LA PERFECTA",
@@ -19309,7 +19805,7 @@
     "status": "Dance Floor",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/b2tek2au/s2627_hero_tributetoeddiepalmieri.jpg?rxy=0.5087334465356602,0.35333972082181486&v=1dced25dff5c0f0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:00.130552"
+    "scraped_at": "2026-12-01T14:53:14.254050"
   },
   {
     "title": "ROBERT GLASPER",
@@ -19325,7 +19821,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/2905/robert-glasper-2024-credit-todd-cooper-4-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.696875"
+    "scraped_at": "2026-12-01T14:54:01.138521"
   },
   {
     "title": "CLOSED FOR PRIVATE EVENT",
@@ -19341,7 +19837,39 @@
     "status": null,
     "series": null,
     "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1792704895382-YCS0S9ENZD40XIWCTED7/230527-WJA-DawnClub-043.jpg",
-    "scraped_at": "2026-11-16T20:18:19.692379"
+    "scraped_at": "2026-12-01T14:53:41.688793"
+  },
+  {
+    "title": "Smith Dobson Quartet",
+    "date": "2026-12-17",
+    "time": null,
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "Smith Dobson Quartet"
+    ],
+    "description": "Thursday, December 17, 2026 @ 7pm",
+    "ticket_url": "https://keysjazzbistro.com/event/smith-dobson-quartet-9/",
+    "price": "$30",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/10/IMG_6519.jpg?resize=650%2C975&ssl=1",
+    "scraped_at": "2026-12-01T14:53:52.130048"
+  },
+  {
+    "title": "Private Event",
+    "date": "2026-12-17",
+    "time": "6:00 PM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Private Event"
+    ],
+    "description": null,
+    "ticket_url": "https://mrtipplessf.com/calendar/private-event/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://mrtipplessf.com/wp-content/uploads/Closed-Sign-music-store.jpg",
+    "scraped_at": "2026-12-01T14:53:59.144936"
   },
   {
     "title": "CYRUS CHESTNUT PLAYS 'A CHARLIE BROWN CHRISTMAS'",
@@ -19354,10 +19882,10 @@
     "description": null,
     "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/cyrus-chestnut-charlie-brown-christmas/",
     "price": null,
-    "status": null,
+    "status": "Almost Sold Out",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/udnecedl/s2627_hero_cyruschestnut.jpg?rxy=0.6325994724383458,0.4057934058483158&v=1dced26305b4420&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:00.213903"
+    "scraped_at": "2026-12-01T14:53:14.325952"
   },
   {
     "title": "BRIAN BLADE & THE FELLOWSHIP BAND",
@@ -19373,7 +19901,7 @@
     "status": "Members Only",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/1ujjzmqj/s2627_hero_brianbladethefellowshipband.jpg?rxy=0.5012496265544596,0.26286582387158347&v=1dced24e67b7b50&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:00.249204"
+    "scraped_at": "2026-12-01T14:53:14.366800"
   },
   {
     "title": "ROBERT GLASPER",
@@ -19389,7 +19917,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/2905/robert-glasper-2024-credit-todd-cooper-4-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.696904"
+    "scraped_at": "2026-12-01T14:54:01.138570"
   },
   {
     "title": "SKYLAR TANG QUARTET",
@@ -19402,10 +19930,74 @@
     "description": null,
     "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/skylar-tang-quartet/",
     "price": null,
-    "status": null,
+    "status": "Almost Sold Out",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/fohh5fb0/s2627_hero_jhl_skylartang.jpg?v=1dd55b188fce3b0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:00.173519"
+    "scraped_at": "2026-12-01T14:53:14.290456"
+  },
+  {
+    "title": "\u201cFOG CITY FRIDAYS\u201d FEAT. FOG CITY SWING",
+    "date": "2026-12-18",
+    "time": "8:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "\u201cFOG CITY FRIDAYS\u201d FEAT. FOG CITY SWING"
+    ],
+    "description": "Fog City Swing was created by Trumpeter Daniel Herrera in 2023, the goal, to become the \u201cworld\u2019s smallest big band!\u201d Rapidly becoming one of the preeminent Jazz and Swing bands in the Bay Area, their ongoing Friday night residency at San Francisco\u2019s premier Jazz venue, the Dawn Club, features some of Northern California\u2019s top vocalists and instrumentalists to consistently sold out crowds. With a completely original sound and a song list ranging from classic Sinatra and Count Basie to Quincy Jone",
+    "ticket_url": "https://www.dawnclub.com/music/2ctyct385mnhy39-tg9wh-66t2b-5jsrn-ybz7p-btef8-l3cer-ynsl3-jjzrz-hp743-wybnk-z9nak-t6pph-eacgd-dsnc4-7azxb-p6za4-9hznt-scfhn-5xg5r-8423r-a8ts2-7daya-g73fl",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1709252267393-G47OWRPKCJXTVAWDHO0V/DSC_5066-1+%281%29.jpg",
+    "scraped_at": "2026-12-01T14:53:41.726959"
+  },
+  {
+    "title": "John Santos Sextet",
+    "date": "2026-12-18",
+    "time": null,
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "John Santos Sextet"
+    ],
+    "description": "Friday, December 18, 2026 @ 7pm",
+    "ticket_url": "https://keysjazzbistro.com/event/john-santos-sextet/",
+    "price": "$45",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/11/JS-tumbando-Yoshis-5_3_24_-Tom-Ehrlich.png?resize=650%2C563&ssl=1",
+    "scraped_at": "2026-12-01T14:53:52.156652"
+  },
+  {
+    "title": "Yusef Lateef Tribute Show, by Rabiah Kabir and Laurel Fink",
+    "date": "2026-12-18",
+    "time": "12:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Yusef Lateef Tribute Show, by Rabiah Kabir and Laurel Fink"
+    ],
+    "description": null,
+    "ticket_url": null,
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:54:00.233639"
+  },
+  {
+    "title": "Richard Howell\u2019s Sudden Changes",
+    "date": "2026-12-18",
+    "time": "12:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Richard Howell\u2019s Sudden Changes"
+    ],
+    "description": null,
+    "ticket_url": null,
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:54:00.262619"
   },
   {
     "title": "BRIAN BLADE & THE FELLOWSHIP BAND",
@@ -19421,7 +20013,7 @@
     "status": "Members Only",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/1ujjzmqj/s2627_hero_brianbladethefellowshipband.jpg?rxy=0.5012496265544596,0.26286582387158347&v=1dced24e67b7b50&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:00.328058"
+    "scraped_at": "2026-12-01T14:53:14.442771"
   },
   {
     "title": "CHRISTMAS WITH THE COUNT BASIE ORCHESTRA",
@@ -19437,23 +20029,23 @@
     "status": "Almost Sold Out",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/5pslmio3/s2627_hero_countbasie.jpg?rxy=0.5132237385243806,0.289475793562828&v=1dced264ae67670&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:00.402368"
+    "scraped_at": "2026-12-01T14:53:14.517320"
   },
   {
     "title": "ROBERT GLASPER",
     "date": "2026-12-19",
-    "time": "9:30 PM",
+    "time": "7:30 PM",
     "venue": "Yoshi's",
     "artists": [
       "ROBERT GLASPER"
     ],
     "description": null,
-    "ticket_url": "https://www.etix.com/ticket/p/83813669/robert-glasper-sat121926-oakland-yoshis",
+    "ticket_url": "https://www.etix.com/ticket/p/89259295/robert-glasper-sat121926-oakland-yoshis",
     "price": null,
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/2905/robert-glasper-2024-credit-todd-cooper-4-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.696932"
+    "scraped_at": "2026-12-01T14:54:01.138615"
   },
   {
     "title": "DAVID MURRAY QUARTET",
@@ -19469,7 +20061,103 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/w21bgykd/s2627_hero_jhl_davidmurrayquartet.jpg?rxy=0.5147205025206207,0.11651099056973858&v=1dd6086b5470ec0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:00.366575"
+    "scraped_at": "2026-12-01T14:53:14.483254"
+  },
+  {
+    "title": "N.T.B. COLLECTIVE",
+    "date": "2026-12-19",
+    "time": "8:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "N.T.B. COLLECTIVE"
+    ],
+    "description": "The N. T. B. Collective is a Bay Area based jazz fusion group merging sounds and styles from all over the world.",
+    "ticket_url": "https://www.dawnclub.com/music/ntb-2-tg8l8-8z5ns-x5cc8-hr275-w85cj-ka8fh-jglw9-me2wk-hen78-j35pb-tb2p9-6h6tn-chf7a-ll85s-j622n-pxmp7-h4yas",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1710915755401-M13Y1HH6YXW87JO55DSJ/NTB+BSIDE+5.png",
+    "scraped_at": "2026-12-01T14:53:41.765539"
+  },
+  {
+    "title": "Janice Maxie Reid",
+    "date": "2026-12-19",
+    "time": null,
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "Janice Maxie Reid"
+    ],
+    "description": "Saturday, December 19, 2026 @ 7pm",
+    "ticket_url": "https://keysjazzbistro.com/event/janice-maxie-reid-6/",
+    "price": "$40",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/01/Screenshot-2026-01-27-at-7.27.22-PM.png?resize=650%2C553&ssl=1",
+    "scraped_at": "2026-12-01T14:53:52.177662"
+  },
+  {
+    "title": "Fog City Swing",
+    "date": "2026-12-19",
+    "time": null,
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "Fog City Swing"
+    ],
+    "description": "Saturday, December 19, 2026 @ 9pm",
+    "ticket_url": "https://keysjazzbistro.com/event/fog-city-swing-14/",
+    "price": "$40",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2025/11/Screenshot-2025-12-02-at-3.17.01-PM.png?resize=650%2C428&ssl=1",
+    "scraped_at": "2026-12-01T14:53:52.198756"
+  },
+  {
+    "title": "Late Set: Simon Rowe Organ Trio",
+    "date": "2026-12-19",
+    "time": "10:30 PM",
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "Late Set: Simon Rowe Organ Trio"
+    ],
+    "description": "Saturday, December 19, 2026 @ 10:30pm",
+    "ticket_url": "https://keysjazzbistro.com/event/late-set-simon-rowe-organ-trio-79/",
+    "price": "$20",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2024/12/IMG_4773.jpeg?resize=650%2C978&ssl=1",
+    "scraped_at": "2026-12-01T14:53:52.226309"
+  },
+  {
+    "title": "Richard Howell\u2019s Sudden Changes",
+    "date": "2026-12-19",
+    "time": "12:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Richard Howell\u2019s Sudden Changes"
+    ],
+    "description": null,
+    "ticket_url": null,
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:54:00.290107"
+  },
+  {
+    "title": "Jun Iida Quintet",
+    "date": "2026-12-19",
+    "time": "12:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Jun Iida Quintet"
+    ],
+    "description": null,
+    "ticket_url": null,
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:54:00.318483"
   },
   {
     "title": "CHRISTMAS WITH THE COUNT BASIE ORCHESTRA",
@@ -19485,23 +20173,23 @@
     "status": "Member Discount",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/5pslmio3/s2627_hero_countbasie.jpg?rxy=0.5132237385243806,0.289475793562828&v=1dced264ae67670&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:00.477745"
+    "scraped_at": "2026-12-01T14:53:14.588811"
   },
   {
     "title": "ROBERT GLASPER",
     "date": "2026-12-20",
-    "time": "9:00 PM",
+    "time": "7:00 PM",
     "venue": "Yoshi's",
     "artists": [
       "ROBERT GLASPER"
     ],
     "description": null,
-    "ticket_url": "https://www.etix.com/ticket/p/67079424/robert-glasper-sun122026-oakland-yoshis",
+    "ticket_url": "https://www.etix.com/ticket/p/57743556/robert-glasper-sun122026-oakland-yoshis",
     "price": null,
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/2905/robert-glasper-2024-credit-todd-cooper-4-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.696959"
+    "scraped_at": "2026-12-01T14:54:01.138656"
   },
   {
     "title": "DAVID MURRAY QUARTET",
@@ -19517,7 +20205,39 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/w21bgykd/s2627_hero_jhl_davidmurrayquartet.jpg?rxy=0.5147205025206207,0.11651099056973858&v=1dd6086b5470ec0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:00.517938"
+    "scraped_at": "2026-12-01T14:53:14.626962"
+  },
+  {
+    "title": "Mary Stallings",
+    "date": "2026-12-20",
+    "time": null,
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "Mary Stallings"
+    ],
+    "description": null,
+    "ticket_url": "https://keysjazzbistro.com/event/mary-stallings-29/",
+    "price": "$45",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2023/04/stallings_otc.jpg?resize=650%2C366&ssl=1",
+    "scraped_at": "2026-12-01T14:53:52.253187"
+  },
+  {
+    "title": "Adam Shulman Funky Xmas",
+    "date": "2026-12-20",
+    "time": "12:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Adam Shulman Funky Xmas"
+    ],
+    "description": null,
+    "ticket_url": null,
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:54:00.346106"
   },
   {
     "title": "RAQUEL JET\u00c9",
@@ -19533,7 +20253,23 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3077/raquel-copy.png",
-    "scraped_at": "2026-11-16T20:18:40.696974"
+    "scraped_at": "2026-12-01T14:54:01.138678"
+  },
+  {
+    "title": "JOE WARNER",
+    "date": "2026-12-21",
+    "time": "8:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "JOE WARNER"
+    ],
+    "description": "Joe Warner is setting the Bay Area jazz scene on fire. A rising star known for his captivating style and electrifying performances, he's the pianist and musical director for the legendary vocalist The Dynamic Miss Faye Carol, leading the charge with his own Joe Warner Trio while sharing stages and studios with icons like Houston Person, Billy Hart, Buster Williams, John Handy, Mary Stallings, and Gary Bartz. Warner\u2019s deep groove and versatility have also led him to work with not just jazz royalt",
+    "ticket_url": "https://www.dawnclub.com/music/joe-warner-1",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1795129185127-CS5EJ187XJB7AJ9H5QTM/Joe+Warner+Promo.JPG",
+    "scraped_at": "2026-12-01T14:53:41.814400"
   },
   {
     "title": "MAURICE MOBETTA BROWN HOLIDAY SPECTACULAR",
@@ -19549,7 +20285,7 @@
     "status": "Dance Floor",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/wiwaglqn/s2627_hero_mauricemobettabrown.jpg?v=1dce6d4ee9a7f30&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:00.657326"
+    "scraped_at": "2026-12-01T14:53:14.736930"
   },
   {
     "title": "MINDI ABAIR CHRISTMAS SHOW",
@@ -19565,7 +20301,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3017/mindi-abair-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.697017"
+    "scraped_at": "2026-12-01T14:54:01.138745"
   },
   {
     "title": "PRE SHOW WINE TASTING + MUSIC EXPERIENCE W/ MINDI ABAIR (SHOW TICKET NOT INCLUDED)",
@@ -19581,7 +20317,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3019/mindy-wine-tasting-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.697003"
+    "scraped_at": "2026-12-01T14:54:01.138701"
   },
   {
     "title": "COMBO TEZETA",
@@ -19597,7 +20333,23 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/kzolfjz5/s2627_hero_jhl_combotezeta.jpg?rxy=0.49675933456573923,0.1324769723844853&v=1dd6087526fe820&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:00.621637"
+    "scraped_at": "2026-12-01T14:53:14.702630"
+  },
+  {
+    "title": "MIKE OLMOS",
+    "date": "2026-12-22",
+    "time": "8:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "MIKE OLMOS"
+    ],
+    "description": "Mike Olmos has become one the most in demand jazz musicians in the San Francisco Bay Area while maintaining a frequent national and international performance/touring schedule. In the Bay, Mike has been performing with various bands such as the Marcus Shelby Jazz Orchestra, Lavay Smith and her Red Hot Skillet Lickers, Pete Escovedo, Wil Blades, Eddie Roberts, Jubu and Legally Blynd. \u200b",
+    "ticket_url": "https://www.dawnclub.com/music/mike-olmos-quintet-1-tmadk-jz535-cwpmt-52csh-8cllg-zj9h4-bbrtp-bh4nk-55rrn-tfbhj-a56jl-42rlj-jf29y-9lg95",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1721006169545-ZA887CC91562O15VXXAM/Mike+Olmos+promo+pic+%282%29.png",
+    "scraped_at": "2026-12-01T14:53:41.851694"
   },
   {
     "title": "MARCUS SHELBY NEW ORCHESTRA",
@@ -19613,7 +20365,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/trshw0cg/s2627_hero_marcusshelbyneworchestra.jpg?rxy=0.6985738842639061,0.20695564494995952&v=1dced20a978b9b0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:00.734061"
+    "scraped_at": "2026-12-01T14:53:14.812795"
   },
   {
     "title": "NZURI SOUL: CHRISTMAS IN EGYPT IV - THE GIFT",
@@ -19629,7 +20381,55 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3039/nzuri-christmas-in-egypt-golden-night-gala-copy.png",
-    "scraped_at": "2026-11-16T20:18:40.697030"
+    "scraped_at": "2026-12-01T14:54:01.138767"
+  },
+  {
+    "title": "JINX JONES",
+    "date": "2026-12-23",
+    "time": "8:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "JINX JONES"
+    ],
+    "description": "\"Jinx is a guitar virtuoso who seamlessly moves from rockabilly to jazz to twang and back again, sometimes in the same song. Those with a liner note obsession will remember Jinx\u2019s playing on En Vogue\u2019s \u201cFree Your Mind.\u201d",
+    "ticket_url": "https://www.dawnclub.com/music/jinx-jones-nbljb-e66tl-c2r2h-pceah-p6mej-msdc8-9gsjz-zc7m8-75x7f-m3yej-wjfs5-8zl7w-nwjdf-apr99-h258b-wehpw-mgwsa-m76ts-mwhtn-nzpgb-3ekdm-t9mdz-ajjaj-ht8th",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1695335564733-N26J7OMVTHLM1E0AOLB7/Jinx%2BJones%2BJazz%2BPromo%2B1.jpg",
+    "scraped_at": "2026-12-01T14:53:41.888338"
+  },
+  {
+    "title": "The Guitar Hang",
+    "date": "2026-12-23",
+    "time": null,
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "The Guitar Hang"
+    ],
+    "description": "Wednesday, December 23, 2026 @ 7pm",
+    "ticket_url": "https://keysjazzbistro.com/event/the-guitar-hang-7/",
+    "price": "$30",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/03/The-guitar-Hang-copy.jpeg?resize=650%2C813&ssl=1",
+    "scraped_at": "2026-12-01T14:53:52.275071"
+  },
+  {
+    "title": "Closed for the Holiday",
+    "date": "2026-12-23",
+    "time": "8:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Closed for the Holiday"
+    ],
+    "description": null,
+    "ticket_url": "https://mrtipplessf.com/calendar/closed-for-the-holiday-3/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://mrtipplessf.com/wp-content/uploads/Closed-Sign-music-store.jpg",
+    "scraped_at": "2026-12-01T14:53:59.144945"
   },
   {
     "title": "ALVON JOHNSON",
@@ -19645,7 +20445,183 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3073/alvon-johnson-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.697044"
+    "scraped_at": "2026-12-01T14:54:01.138788"
+  },
+  {
+    "title": "Closed for the Holiday",
+    "date": "2026-12-24",
+    "time": "8:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Closed for the Holiday"
+    ],
+    "description": null,
+    "ticket_url": "https://mrtipplessf.com/calendar/closed-for-the-holiday-6/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://mrtipplessf.com/wp-content/uploads/Closed-Sign-music-store.jpg",
+    "scraped_at": "2026-12-01T14:53:59.144953"
+  },
+  {
+    "title": "Closed for the Holiday",
+    "date": "2026-12-25",
+    "time": "8:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Closed for the Holiday"
+    ],
+    "description": null,
+    "ticket_url": "https://mrtipplessf.com/calendar/closed-for-the-holiday-5/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://mrtipplessf.com/wp-content/uploads/2018/12/closedholiday.jpg",
+    "scraped_at": "2026-12-01T14:53:59.144965"
+  },
+  {
+    "title": "Happy Holidays! (We\u2019re Closed Today)",
+    "date": "2026-12-26",
+    "time": null,
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "Happy Holidays! (We\u2019re Closed Today)"
+    ],
+    "description": "We\u2019re closed for Christmas eve and Christmas Day, but are looking forward to seeing you this weekend, as we are open our regular hours Saturday, December 26th.",
+    "ticket_url": "https://keysjazzbistro.com/event/happy-holidays-were-closed-today/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:53:52.290201"
+  },
+  {
+    "title": "The Brad Leali Jazz Quartet ft. Carla Helmbrecht",
+    "date": "2026-12-26",
+    "time": null,
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "The Brad Leali Jazz Quartet ft. Carla Helmbrecht"
+    ],
+    "description": "Saturday, December 26, 2026 @ 7pm",
+    "ticket_url": "https://keysjazzbistro.com/event/the-brad-leali-jazz-quartet-ft-carla-helmbrecht-9/",
+    "price": "$40",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2025/03/b-and-c.jpg?resize=343%2C512&ssl=1",
+    "scraped_at": "2026-12-01T14:53:52.310991"
+  },
+  {
+    "title": "Howard Wiley",
+    "date": "2026-12-26",
+    "time": null,
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "Howard Wiley"
+    ],
+    "description": "Saturday, December 26, 2026 @ 9pm",
+    "ticket_url": "https://keysjazzbistro.com/event/howard-wiley-7/",
+    "price": "$40",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2025/10/howard-wiley.jpg?resize=341%2C512&ssl=1",
+    "scraped_at": "2026-12-01T14:53:52.330911"
+  },
+  {
+    "title": "Late Set: Simon Rowe Organ Trio",
+    "date": "2026-12-26",
+    "time": "10:30 PM",
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "Late Set: Simon Rowe Organ Trio"
+    ],
+    "description": "Saturday, December 26, 2026 @ 10:30pm",
+    "ticket_url": "https://keysjazzbistro.com/event/late-set-simon-rowe-organ-trio-77/",
+    "price": "$20",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2024/12/IMG_4773.jpeg?resize=650%2C978&ssl=1",
+    "scraped_at": "2026-12-01T14:53:52.353197"
+  },
+  {
+    "title": "Nadav Beary Trio",
+    "date": "2026-12-26",
+    "time": "12:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Nadav Beary Trio"
+    ],
+    "description": null,
+    "ticket_url": null,
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:54:00.417816"
+  },
+  {
+    "title": "DJ QUIK WITH BAND",
+    "date": "2026-12-26",
+    "time": "9:30 PM",
+    "venue": "Yoshi's",
+    "artists": [
+      "DJ QUIK WITH BAND"
+    ],
+    "description": null,
+    "ticket_url": "https://www.etix.com/ticket/p/92195938/dj-quik-with-band-oakland-yoshis",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://yoshis.com/userfiles/events/images/3109/quik23-153-1-copy.jpg",
+    "scraped_at": "2026-12-01T14:54:01.138831"
+  },
+  {
+    "title": "Roberta Donnay & the Prohibition Mob **Prohibition Holiday Party**",
+    "date": "2026-12-27",
+    "time": null,
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "Roberta Donnay & the Prohibition Mob **Prohibition Holiday Party**"
+    ],
+    "description": null,
+    "ticket_url": "https://keysjazzbistro.com/event/roberta-donnay-the-prohibition-mobprohibition-holiday-party/",
+    "price": "$40",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/11/r-donnay-flask.jpeg?resize=650%2C812&ssl=1",
+    "scraped_at": "2026-12-01T14:53:52.376105"
+  },
+  {
+    "title": "Nicolas Bearde \u201cA swinging countdown to the New Year\u201d",
+    "date": "2026-12-27",
+    "time": "12:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Nicolas Bearde \u201cA swinging countdown to the New Year\u201d"
+    ],
+    "description": null,
+    "ticket_url": null,
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:54:00.459196"
+  },
+  {
+    "title": "DJ QUIK WITH BAND",
+    "date": "2026-12-27",
+    "time": "7:00 PM",
+    "venue": "Yoshi's",
+    "artists": [
+      "DJ QUIK WITH BAND"
+    ],
+    "description": null,
+    "ticket_url": "https://www.etix.com/ticket/p/69187152/dj-quik-with-band-sun122726-oakland-yoshis",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://yoshis.com/userfiles/events/images/3109/quik23-153-1-copy.jpg",
+    "scraped_at": "2026-12-01T14:54:01.138872"
   },
   {
     "title": "LARRY VUCKOVICH ALL-STARS",
@@ -19661,7 +20637,23 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3076/larry-vuckovich-copy.jpg",
-    "scraped_at": "2026-11-16T20:18:40.697057"
+    "scraped_at": "2026-12-01T14:54:01.138893"
+  },
+  {
+    "title": "LUKE WESTBROOK",
+    "date": "2026-12-28",
+    "time": "8:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "LUKE WESTBROOK"
+    ],
+    "description": "Early exposure to jazz through educational programs (b.1979 SF, CA) allowed Luke to participate in the Monterey Jazz Festival, and the Grammy in the Schools programs as part of the San Francisco Jazz Festival.",
+    "ticket_url": "https://www.dawnclub.com/music/luke-westbrook-b5ma2-tkz9h-yw7y8-5k6y8-gswyw-kynzk-2slmn-7tem2-h9bl2-7n9pr-ad7b8-tm96c-57mz3",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1747869473440-UBR9GPMXWXSN02M3QVQN/Luke+Westbrook+Promo.JPEG",
+    "scraped_at": "2026-12-01T14:53:41.926250"
   },
   {
     "title": "BONEY JAMES LIVE",
@@ -19677,7 +20669,23 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/2891/boneyjamesasmprfinal-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.697073"
+    "scraped_at": "2026-12-01T14:54:01.138915"
+  },
+  {
+    "title": "GRAHAM MESSER BAND",
+    "date": "2026-12-29",
+    "time": "8:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "GRAHAM MESSER BAND"
+    ],
+    "description": "At just 21 years of age, Graham is a young gun making a name for himself in the world of Jazz today. A dyed-in-the-wool bebop pianist, he seeks to uphold the tradition of Bud Powell, Charlie Parker, Kenny Clarke, Hank Jones, and Barry Harris, among others, and treats their music equally as soul food and as ground as fertile for intellectual exploration as any of the great European masters of the last 400 years.",
+    "ticket_url": "https://www.dawnclub.com/music/graham-messer-1-7kdk8-n6jlc-ff5dz-8axal-adelr-dbhew-6h2fg-5mz99-necym-myh5r-kmsl6-6esj6-k4crc-zp6ah",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1714532584406-TWHKRLVEMK73E3G70XX1/Graham+Messer+promo.jpg",
+    "scraped_at": "2026-12-01T14:53:41.963982"
   },
   {
     "title": "BONEY JAMES LIVE",
@@ -19693,7 +20701,55 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/2891/boneyjamesasmprfinal-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.697102"
+    "scraped_at": "2026-12-01T14:54:01.138956"
+  },
+  {
+    "title": "CHRIS ASCHMAN VOLCANIC BAND",
+    "date": "2026-12-30",
+    "time": "8:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "CHRIS ASCHMAN VOLCANIC BAND"
+    ],
+    "description": "Jazz trumpeter/steelpan musician Chris Aschman enjoys a multi-faceted career as a performer, educator, studio musician, and arranger. A Baltimore native, Chris segued to Philadelphia to study jazz trumpet at the University of the Arts in 2004 and became a mainstay in the Philly scene. Since this time he has enjoyed a diverse career, having shared the stage with artist such as Paquito D\u2019Rivera, Stanley Clarke, Dionne Warwick, Bakithi Kumalo, Chaka Khan, Kool and the Gang, Andy Narell, Ray Holman,",
+    "ticket_url": "https://www.dawnclub.com/music/chris-aschman-and-sky-daddy-lkp7c-tkfbx",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1769997726921-ANMZ3CJ2E641BM1ILX1I/Sky%2BDaddy%2BPromo%2B%281%29.webp",
+    "scraped_at": "2026-12-01T14:53:41.999723"
+  },
+  {
+    "title": "Patrick Wolff Quartet feat. Noel Jewkes",
+    "date": "2026-12-30",
+    "time": null,
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "Patrick Wolff Quartet feat. Noel Jewkes"
+    ],
+    "description": "Wednesday, December 30, 2026 @ 7pm",
+    "ticket_url": "https://keysjazzbistro.com/event/patrick-wolff-quartet-feat-noel-jewkes/",
+    "price": "$30",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2024/11/Patrick-Noel.jpg?resize=342%2C512&ssl=1",
+    "scraped_at": "2026-12-01T14:53:52.398788"
+  },
+  {
+    "title": "Hannah Mayer Trio",
+    "date": "2026-12-30",
+    "time": "12:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Hannah Mayer Trio"
+    ],
+    "description": null,
+    "ticket_url": null,
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:54:00.485889"
   },
   {
     "title": "CIMAFUNK",
@@ -19708,8 +20764,8 @@
     "price": null,
     "status": "Dance Floor",
     "series": null,
-    "image_url": "https://www.sfjazz.org/media/kueo0bws/s2627_hero_cimafunk.jpg?v=1dce6d56bae2670&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:00.771085"
+    "image_url": "https://www.sfjazz.org/media/kueo0bws/s2627_hero_cimafunk.jpg?rxy=0.5551063639654936,0.31854232787639997&v=1dd7b0b95f37500&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:14.845708"
   },
   {
     "title": "New Year\u2019s Eve at \u201cEl Matador!\u201d with Lavay Smith and her Red Hot Skillet Lickers!",
@@ -19725,23 +20781,71 @@
     "status": null,
     "series": null,
     "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2025/03/l-smith-420.jpg?resize=512%2C394&ssl=1",
-    "scraped_at": "2026-11-16T20:18:30.344828"
+    "scraped_at": "2026-12-01T14:53:52.428101"
   },
   {
     "title": "BONEY JAMES LIVE",
     "date": "2026-12-31",
-    "time": "11:00 PM",
+    "time": "8:00 PM",
     "venue": "Yoshi's",
     "artists": [
       "BONEY JAMES LIVE"
     ],
     "description": null,
-    "ticket_url": "https://www.etix.com/ticket/p/62068126/boney-james-thu123126-oakland-yoshis",
+    "ticket_url": "https://www.etix.com/ticket/p/86277050/boney-james-thu123126-oakland-yoshis",
     "price": null,
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/2891/boneyjamesasmprfinal-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.697131"
+    "scraped_at": "2026-12-01T14:54:01.138999"
+  },
+  {
+    "title": "NYE CELEBRATION FEAT. FOG CITY",
+    "date": "2026-12-31",
+    "time": "8:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "NYE CELEBRATION FEAT. FOG CITY"
+    ],
+    "description": "Ladies and Gentlemen, introducing Fog City! The bay area's newest and hottest swing band featuring an electrifying three horn front line, stellar crooning vocals, and a swing till you drop rhythm section. This seven piece ensemble will transport you to the 1940\u2019s, it is truly the world\u2019s smallest big band!",
+    "ticket_url": "https://www.dawnclub.com/music/2ctyct385mnhy39-tg9wh-66t2b-5jsrn-ybz7p-btef8-l3cer-ynsl3-jjzrz-hp743-wybnk-z9nak-t6pph-eacgd-dsnc4-7azxb-p6za4-6jec5-434hg-5jrwj-7htw3",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1709252267393-G47OWRPKCJXTVAWDHO0V/DSC_5066-1+%281%29.jpg",
+    "scraped_at": "2026-12-01T14:53:42.036559"
+  },
+  {
+    "title": "Americano Social Club",
+    "date": "2026-12-31",
+    "time": "12:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Americano Social Club"
+    ],
+    "description": null,
+    "ticket_url": null,
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:54:00.513095"
+  },
+  {
+    "title": "Tony Lindsay NYE!",
+    "date": "2026-12-31",
+    "time": "12:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Tony Lindsay NYE!"
+    ],
+    "description": null,
+    "ticket_url": null,
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:54:00.540446"
   },
   {
     "title": "Patrick Wolff\u2019s \u201cSwinging Organ\u201d Quartet",
@@ -19776,6 +20880,22 @@
     "scraped_at": "2026-08-27T09:13:03.588494"
   },
   {
+    "title": "Closed for the Holiday",
+    "date": "2027-01-01",
+    "time": "8:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Closed for the Holiday"
+    ],
+    "description": null,
+    "ticket_url": "https://mrtipplessf.com/calendar/closed-for-the-holiday-4/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://mrtipplessf.com/wp-content/uploads/2018/12/closedholiday.jpg",
+    "scraped_at": "2026-12-01T14:53:59.144974"
+  },
+  {
     "title": "PACIFIC MAMBO ORCHESTRA",
     "date": "2027-01-02",
     "time": "7:30 PM",
@@ -19788,8 +20908,40 @@
     "price": null,
     "status": null,
     "series": null,
-    "image_url": "https://yoshis.com/userfiles/events/images/3093/pacific-mambo-orchestra---profile-copy-2.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.697163"
+    "image_url": "https://yoshis.com/userfiles/events/images/3093/pmo-new-copy.png",
+    "scraped_at": "2026-12-01T14:54:01.139043"
+  },
+  {
+    "title": "Billy Edwards Trio",
+    "date": "2027-01-02",
+    "time": "12:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Billy Edwards Trio"
+    ],
+    "description": null,
+    "ticket_url": null,
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:54:00.584213"
+  },
+  {
+    "title": "Charles Unger Experience",
+    "date": "2027-01-02",
+    "time": "12:00 AM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Charles Unger Experience"
+    ],
+    "description": null,
+    "ticket_url": null,
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": null,
+    "scraped_at": "2026-12-01T14:54:00.612854"
   },
   {
     "title": "PACIFIC MAMBO ORCHESTRA",
@@ -19804,8 +20956,24 @@
     "price": null,
     "status": null,
     "series": null,
-    "image_url": "https://yoshis.com/userfiles/events/images/3093/pacific-mambo-orchestra---profile-copy-2.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.697193"
+    "image_url": "https://yoshis.com/userfiles/events/images/3093/pmo-new-copy.png",
+    "scraped_at": "2026-12-01T14:54:01.139085"
+  },
+  {
+    "title": "Guilhem Fourty Quartet",
+    "date": "2027-01-03",
+    "time": "6:00 PM",
+    "venue": "Mr. Tipple's",
+    "artists": [
+      "Guilhem Fourty Quartet"
+    ],
+    "description": "&lt;p&gt;Brahm Sasner | Piano Jonah Hieb | Trumpet Aidan McCarthy | Bass Guilhem Fourty | Drums Guilhem Fourty is a drummer, producer, and composer originally from Toulouse, France. He recently received his Bachelor\\'s and Master\\'s degrees from Berklee College of Music, where he studied with Terri Lyne Carrington, Neal Smith, and Ralph Peterson Jr. Guilhem [&hellip;]&lt;/p&gt;\\n",
+    "ticket_url": "https://mrtipplessf.com/calendar/guilhem-fourty-quartet/2027-01-03/1/",
+    "price": "$15 \u2013 30",
+    "status": null,
+    "series": null,
+    "image_url": "https://mrtipplessf.com/wp-content/uploads/Guilhem-Fourty-9321c1b0-c127-4424-9237-1de332c656fb-1.jpg",
+    "scraped_at": "2026-12-01T14:53:59.144987"
   },
   {
     "title": "MUSIC MONDAY PRESENTS: SANG SIS!",
@@ -19821,7 +20989,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3052/music-monday-new-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.697208"
+    "scraped_at": "2026-12-01T14:54:01.139106"
   },
   {
     "title": "STEVE TURRE QUARTET",
@@ -19837,7 +21005,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3064/steveturre-6.jpg",
-    "scraped_at": "2026-11-16T20:18:40.697222"
+    "scraped_at": "2026-12-01T14:54:01.139128"
   },
   {
     "title": "COCO MONTOYA",
@@ -19853,7 +21021,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3046/coco-2-copy.png",
-    "scraped_at": "2026-11-16T20:18:40.697237"
+    "scraped_at": "2026-12-01T14:54:01.139149"
   },
   {
     "title": "JENNY SCHEINMAN QUINTET",
@@ -19869,7 +21037,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/c10gajlw/s2627_hero_jenny_scheinman_2027.jpg?v=1dd614d76a65050&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:07.154134"
+    "scraped_at": "2026-12-01T14:53:22.240272"
   },
   {
     "title": "CHRIS BOTTI",
@@ -19885,7 +21053,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/1q3bznzm/s2627_hero_chrisbotti.jpg?rxy=0.7212739340017585,0.2868147965937035&v=1dced26b6c360b0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:07.197474"
+    "scraped_at": "2026-12-01T14:53:22.280313"
   },
   {
     "title": "CHRIS BOTTI",
@@ -19901,7 +21069,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/1q3bznzm/s2627_hero_chrisbotti.jpg?rxy=0.7212739340017585,0.2868147965937035&v=1dced26b6c360b0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:07.320057"
+    "scraped_at": "2026-12-01T14:53:22.405698"
   },
   {
     "title": "JENNY SCHEINMAN QUINTET",
@@ -19917,23 +21085,23 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/c10gajlw/s2627_hero_jenny_scheinman_2027.jpg?v=1dd614d76a65050&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:07.282877"
+    "scraped_at": "2026-12-01T14:53:22.361401"
   },
   {
     "title": "LALAH HATHAWAY",
     "date": "2027-01-08",
-    "time": "7:30 PM",
+    "time": "9:30 PM",
     "venue": "Yoshi's",
     "artists": [
       "LALAH HATHAWAY"
     ],
     "description": null,
-    "ticket_url": "https://www.etix.com/ticket/p/33631077/lalah-hathaway-fri1827-oakland-yoshis",
+    "ticket_url": "https://www.etix.com/ticket/p/56595300/lalah-hathaway-fri1827-oakland-yoshis",
     "price": null,
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3078/lalah-photo-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.697265"
+    "scraped_at": "2026-12-01T14:54:01.139193"
   },
   {
     "title": "KENDRICK SCOTT QUINTET",
@@ -19949,7 +21117,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/x0sp440i/s2627_hero_jhl_kendrickscottquintet.jpg?v=1dd55b25a4f50b0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:07.433742"
+    "scraped_at": "2026-12-01T14:53:22.524696"
   },
   {
     "title": "CHRIS BOTTI",
@@ -19965,23 +21133,23 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/1q3bznzm/s2627_hero_chrisbotti.jpg?rxy=0.7212739340017585,0.2868147965937035&v=1dced26b6c360b0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:07.396280"
+    "scraped_at": "2026-12-01T14:53:22.485527"
   },
   {
     "title": "LALAH HATHAWAY",
     "date": "2027-01-09",
-    "time": "7:30 PM",
+    "time": "9:30 PM",
     "venue": "Yoshi's",
     "artists": [
       "LALAH HATHAWAY"
     ],
     "description": null,
-    "ticket_url": "https://www.etix.com/ticket/p/70102189/lalah-hathaway-sat1927-oakland-yoshis",
+    "ticket_url": "https://www.etix.com/ticket/p/54390825/lalah-hathaway-sat1927-oakland-yoshis",
     "price": null,
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3078/lalah-photo-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.697293"
+    "scraped_at": "2026-12-01T14:54:01.139237"
   },
   {
     "title": "KENDRICK SCOTT QUINTET",
@@ -19997,7 +21165,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/x0sp440i/s2627_hero_jhl_kendrickscottquintet.jpg?v=1dd55b25a4f50b0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:07.605848"
+    "scraped_at": "2026-12-01T14:53:22.707915"
   },
   {
     "title": "CHRIS BOTTI",
@@ -20013,7 +21181,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/1q3bznzm/s2627_hero_chrisbotti.jpg?rxy=0.7212739340017585,0.2868147965937035&v=1dced26b6c360b0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:07.547246"
+    "scraped_at": "2026-12-01T14:53:22.645674"
   },
   {
     "title": "LALAH HATHAWAY",
@@ -20029,7 +21197,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3078/lalah-photo-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.697321"
+    "scraped_at": "2026-12-01T14:54:01.139279"
   },
   {
     "title": "CHRIS BOTTI",
@@ -20045,7 +21213,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/1q3bznzm/s2627_hero_chrisbotti.jpg?rxy=0.7212739340017585,0.2868147965937035&v=1dced26b6c360b0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:07.724472"
+    "scraped_at": "2026-12-01T14:53:22.826311"
   },
   {
     "title": "CHRIS BOTTI",
@@ -20061,7 +21229,23 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/1q3bznzm/s2627_hero_chrisbotti.jpg?rxy=0.7212739340017585,0.2868147965937035&v=1dced26b6c360b0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:07.764242"
+    "scraped_at": "2026-12-01T14:53:22.864495"
+  },
+  {
+    "title": "CLOSED FOR PRIVATE EVENT",
+    "date": "2027-01-12",
+    "time": "5:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "CLOSED FOR PRIVATE EVENT"
+    ],
+    "description": null,
+    "ticket_url": "https://www.dawnclub.com/music/closed-for-a-private-event-35f2f-wzyan-s55l9-6p9xk-cegh4-akynk-yehpj-kdlha-l3sen-j7ew4-sebzf-9wckr",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1792704743721-8LTQU3O4188LRE1H9PV8/230527-WJA-DawnClub-048.jpg",
+    "scraped_at": "2026-12-01T14:53:42.071543"
   },
   {
     "title": "ANA POPOVIC",
@@ -20077,7 +21261,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3048/anapromophotob-1-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.697336"
+    "scraped_at": "2026-12-01T14:54:01.139300"
   },
   {
     "title": "KURT ROSENWINKEL & GERALD CLAYTON",
@@ -20093,7 +21277,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/mw3nqz25/s2627_hero_kurtrosenwinkelgeraldclayton.jpg?rxy=0.517714030513101,0.2495608390259612&v=1dced26d95b9430&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:07.841646"
+    "scraped_at": "2026-12-01T14:53:22.942911"
   },
   {
     "title": "ARUN RAMAMURTHY TRIO",
@@ -20109,7 +21293,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/qywgrchh/s2627_hero_jhl_arunramamurthytrio.jpg?rxy=0.4759003371340785,0.11396674251125913&v=1dd620e018e9a90&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:07.803243"
+    "scraped_at": "2026-12-01T14:53:22.903745"
   },
   {
     "title": "EMMALINE: SINATRA, MY SWEETHEART",
@@ -20122,10 +21306,10 @@
     "description": null,
     "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/emmaline-sinatra-my-sweetheart/",
     "price": null,
-    "status": null,
+    "status": "Almost Sold Out",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/svdeed0k/s2627_hero_emmaline.jpg?rxy=0.516217266516861,0.3666447056674371&v=1dced26e98eeaf0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:07.957356"
+    "scraped_at": "2026-12-01T14:53:23.053194"
   },
   {
     "title": "LARRY GOLDINGS, PETER BERNSTEIN, BILL STEWART",
@@ -20141,7 +21325,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/zoeln0lu/s2627_hero_jhl_goldingsbernsteinstewart.jpg?rxy=0.5222043225018214,0.1644089360139787&v=1dd60898d22b130&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:07.918091"
+    "scraped_at": "2026-12-01T14:53:23.019193"
   },
   {
     "title": "TOWER OF POWER RESIDENCY",
@@ -20157,7 +21341,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3010/tower-of-power-2026-18x24.jpg",
-    "scraped_at": "2026-11-16T20:18:40.697350"
+    "scraped_at": "2026-12-01T14:54:01.139322"
   },
   {
     "title": "LARRY GOLDINGS, PETER BERNSTEIN, BILL STEWART",
@@ -20173,7 +21357,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/zoeln0lu/s2627_hero_jhl_goldingsbernsteinstewart.jpg?rxy=0.5222043225018214,0.1644089360139787&v=1dd60898d22b130&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:08.071024"
+    "scraped_at": "2026-12-01T14:53:23.163165"
   },
   {
     "title": "CHARLES ALTURA / JEREMY PELT ALL-STAR QUINTET",
@@ -20205,7 +21389,23 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3010/tower-of-power-2026-18x24.jpg",
-    "scraped_at": "2026-11-16T20:18:40.697364"
+    "scraped_at": "2026-12-01T14:54:01.139343"
+  },
+  {
+    "title": "CHARLES ALTURA / JEREMY PELT ALL-STAR BAND",
+    "date": "2027-01-16",
+    "time": "7:00 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "CHARLES ALTURA / JEREMY PELT ALL-STAR BAND"
+    ],
+    "description": "w/ Orrin Evans, Buster Williams & Lenny White",
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/jeremy-pelt-all-star-band-charles-altura/",
+    "price": null,
+    "status": "Member Discount",
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/i1sbeqox/s2627_hero_jeremypelt-charlesaltura.jpg?rxy=0.5087334465356602,0.2389168511494634&v=1dced27068c2eb0&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:23.125588"
   },
   {
     "title": "LARRY GOLDINGS, PETER BERNSTEIN, BILL STEWART",
@@ -20221,7 +21421,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/zoeln0lu/s2627_hero_jhl_goldingsbernsteinstewart.jpg?rxy=0.5222043225018214,0.1644089360139787&v=1dd60898d22b130&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:08.148346"
+    "scraped_at": "2026-12-01T14:53:23.237032"
   },
   {
     "title": "TOWER OF POWER RESIDENCY",
@@ -20237,7 +21437,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3010/tower-of-power-2026-18x24.jpg",
-    "scraped_at": "2026-11-16T20:18:40.697379"
+    "scraped_at": "2026-12-01T14:54:01.139365"
   },
   {
     "title": "ANDY MCKEE",
@@ -20253,7 +21453,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/2978/andy-mckee-is-that-guy-awake-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.697393"
+    "scraped_at": "2026-12-01T14:54:01.139386"
   },
   {
     "title": "VIJAY IYER & WADADA LEO SMITH",
@@ -20269,7 +21469,23 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/hgxhswqb/s2627_hero_wadadaleosmithvijayiyer.jpg?rxy=0.5192107945093412,0.27350981174808126&v=1dced27218c69f0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:08.240773"
+    "scraped_at": "2026-12-01T14:53:23.311167"
+  },
+  {
+    "title": "NATURALLY 7",
+    "date": "2027-01-21",
+    "time": "7:30 PM",
+    "venue": "Yoshi's",
+    "artists": [
+      "NATURALLY 7"
+    ],
+    "description": null,
+    "ticket_url": "https://www.etix.com/ticket/p/58480754/naturally-7-thu12127-oakland-yoshis",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://yoshis.com/userfiles/events/images/3097/naturally-7-copy.jpeg",
+    "scraped_at": "2026-12-01T14:54:01.139406"
   },
   {
     "title": "ELIANE ELIAS QUARTET",
@@ -20284,8 +21500,8 @@
     "price": null,
     "status": null,
     "series": null,
-    "image_url": "https://www.sfjazz.org/media/0wol2gp5/s2627_hero_elianeelias.jpg?rxy=0.4279081907386933,0.26789214245690934&v=1dced273f037190&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:08.315521"
+    "image_url": "https://www.sfjazz.org/media/1k4fzvpk/s2627_hero_elianeelias.jpg?rxy=0.6447735641520015,0.2919740700367713&v=1dd75e8b1986540&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:23.385972"
   },
   {
     "title": "MELODIOUS: MUSIC OF ESPERANZA SPALDING",
@@ -20301,7 +21517,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/r3aotcpz/s2627_hero_melodious_v2.jpg?rxy=0.49850356577988525,0.1461853642056428&v=1dd6556b4beaa10&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:08.278438"
+    "scraped_at": "2026-12-01T14:53:23.349002"
   },
   {
     "title": "TOWER OF POWER RESIDENCY",
@@ -20317,7 +21533,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3010/tower-of-power-2026-18x24.jpg",
-    "scraped_at": "2026-11-16T20:18:40.697407"
+    "scraped_at": "2026-12-01T14:54:01.139427"
   },
   {
     "title": "CAITY GYORGY",
@@ -20333,7 +21549,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/yoypzldm/s2627_hero_jhl_caitygyorgy.jpg?rxy=0.48628198659205835,0.2788318056863302&v=1dd608a6d3499a0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:08.388496"
+    "scraped_at": "2026-12-01T14:53:23.488032"
   },
   {
     "title": "ELIANE ELIAS QUARTET",
@@ -20348,8 +21564,8 @@
     "price": null,
     "status": null,
     "series": null,
-    "image_url": "https://www.sfjazz.org/media/0wol2gp5/s2627_hero_elianeelias.jpg?rxy=0.4279081907386933,0.26789214245690934&v=1dced273f037190&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:08.426897"
+    "image_url": "https://www.sfjazz.org/media/1k4fzvpk/s2627_hero_elianeelias.jpg?rxy=0.6447735641520015,0.2919740700367713&v=1dd75e8b1986540&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:23.525845"
   },
   {
     "title": "TOWER OF POWER RESIDENCY",
@@ -20365,7 +21581,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3010/tower-of-power-2026-18x24.jpg",
-    "scraped_at": "2026-11-16T20:18:40.697420"
+    "scraped_at": "2026-12-01T14:54:01.139448"
   },
   {
     "title": "ELIANE ELIAS QUARTET",
@@ -20380,8 +21596,8 @@
     "price": null,
     "status": "Member Discount",
     "series": null,
-    "image_url": "https://www.sfjazz.org/media/0wol2gp5/s2627_hero_elianeelias.jpg?rxy=0.4279081907386933,0.26789214245690934&v=1dced273f037190&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:08.538440"
+    "image_url": "https://www.sfjazz.org/media/1k4fzvpk/s2627_hero_elianeelias.jpg?rxy=0.6447735641520015,0.2919740700367713&v=1dd75e8b1986540&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:23.637040"
   },
   {
     "title": "CAITY GYORGY",
@@ -20397,7 +21613,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/yoypzldm/s2627_hero_jhl_caitygyorgy.jpg?rxy=0.48628198659205835,0.2788318056863302&v=1dd608a6d3499a0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:08.503778"
+    "scraped_at": "2026-12-01T14:53:23.602834"
   },
   {
     "title": "TOWER OF POWER RESIDENCY",
@@ -20413,7 +21629,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3010/tower-of-power-2026-18x24.jpg",
-    "scraped_at": "2026-11-16T20:18:40.697435"
+    "scraped_at": "2026-12-01T14:54:01.139469"
   },
   {
     "title": "Marco de Carvalho Brazilian Trio ft. Neal Chin & Ami Molinelli",
@@ -20445,7 +21661,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/lorfghpu/s12_edu_meganav_sfjam.jpg?v=1dc4f2407b21300&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:08.626378"
+    "scraped_at": "2026-12-01T14:53:23.712372"
   },
   {
     "title": "JON B",
@@ -20461,7 +21677,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3087/jon-b2-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.697448"
+    "scraped_at": "2026-12-01T14:54:01.139491"
   },
   {
     "title": "JON B",
@@ -20477,7 +21693,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3087/jon-b2-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.697462"
+    "scraped_at": "2026-12-01T14:54:01.139519"
   },
   {
     "title": "JON B",
@@ -20493,7 +21709,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3087/jon-b2-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.697489"
+    "scraped_at": "2026-12-01T14:54:01.139565"
   },
   {
     "title": "JON B",
@@ -20509,7 +21725,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3087/jon-b2-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.697528"
+    "scraped_at": "2026-12-01T14:54:01.139608"
   },
   {
     "title": "MASHA CAMPAGNE",
@@ -20525,7 +21741,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/voyg1yyu/s2627_hero_jhl_mashacampagne.jpg?rxy=0.5027463905506997,0.18835790873609878&v=1dd608b00473450&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:08.662153"
+    "scraped_at": "2026-12-01T14:53:23.750749"
   },
   {
     "title": "TERENCE BLANCHARD",
@@ -20541,7 +21757,7 @@
     "status": "Member Discount",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/fe1lnumg/s2627_hero_terenceblanchard.jpg?rxy=0.4368887747161341,0.2814928026554546&v=1dced275c80e1d0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:08.696169"
+    "scraped_at": "2026-12-01T14:53:23.784312"
   },
   {
     "title": "TOWER OF POWER RESIDENCY",
@@ -20557,7 +21773,7 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3010/tower-of-power-2026-18x24.jpg",
-    "scraped_at": "2026-11-16T20:18:40.697544"
+    "scraped_at": "2026-12-01T14:54:01.139629"
   },
   {
     "title": "TERENCE BLANCHARD",
@@ -20573,7 +21789,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/fe1lnumg/s2627_hero_terenceblanchard.jpg?rxy=0.4368887747161341,0.2814928026554546&v=1dced275c80e1d0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:08.806442"
+    "scraped_at": "2026-12-01T14:53:23.919918"
   },
   {
     "title": "ORCHESTRA GOLD",
@@ -20589,7 +21805,7 @@
     "status": "Dance Floor",
     "series": null,
     "image_url": "https://www.sfjazz.org/media/icnpcoci/s2627_hero_jhl_orchestragold.jpg?rxy=0.50573991854318,0.148442954199232&v=1dd609b81704980&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:08.768319"
+    "scraped_at": "2026-12-01T14:53:23.857294"
   },
   {
     "title": "TOWER OF POWER RESIDENCY",
@@ -20605,7 +21821,23 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3010/tower-of-power-2026-18x24.jpg",
-    "scraped_at": "2026-11-16T20:18:40.697558"
+    "scraped_at": "2026-12-01T14:54:01.139650"
+  },
+  {
+    "title": "CLOSED FOR PRIVATE EVENT",
+    "date": "2027-01-30",
+    "time": "5:00\u202fPM",
+    "venue": "Dawn Club",
+    "artists": [
+      "CLOSED FOR PRIVATE EVENT"
+    ],
+    "description": null,
+    "ticket_url": "https://www.dawnclub.com/music/closed-for-a-private-event-35f2f-wzyan-s55l9-6p9xk-cegh4-akynk-yehpj-kdlha-l3sen-j7ew4-9y9ly-m76lb-tmtys",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63eebdb2b5694835bdac5b67/1792704895382-YCS0S9ENZD40XIWCTED7/230527-WJA-DawnClub-043.jpg",
+    "scraped_at": "2026-12-01T14:53:42.105089"
   },
   {
     "title": "TERENCE BLANCHARD",
@@ -20621,7 +21853,7 @@
     "status": null,
     "series": null,
     "image_url": "https://www.sfjazz.org/media/fe1lnumg/s2627_hero_terenceblanchard.jpg?rxy=0.4368887747161341,0.2814928026554546&v=1dced275c80e1d0&width=720&height=405&mode=crop&quality=70",
-    "scraped_at": "2026-11-16T20:18:08.887172"
+    "scraped_at": "2026-12-01T14:53:23.992932"
   },
   {
     "title": "TOWER OF POWER RESIDENCY",
@@ -20637,7 +21869,23 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3010/tower-of-power-2026-18x24.jpg",
-    "scraped_at": "2026-11-16T20:18:40.697572"
+    "scraped_at": "2026-12-01T14:54:01.139670"
+  },
+  {
+    "title": "JON CLEARY & ABSOLUTE MONSTER GENTLEMEN",
+    "date": "2027-02-02",
+    "time": "7:30 PM",
+    "venue": "Yoshi's",
+    "artists": [
+      "JON CLEARY & ABSOLUTE MONSTER GENTLEMEN"
+    ],
+    "description": null,
+    "ticket_url": "https://www.etix.com/ticket/p/79018040/jon-cleary-absolute-monster-gentlemen-tue2227-oakland-yoshis",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://yoshis.com/userfiles/events/images/3106/jon-cleary-copy.jpeg",
+    "scraped_at": "2026-12-01T14:54:01.139693"
   },
   {
     "title": "THE COOKERS",
@@ -20653,7 +21901,39 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3075/the-cookers-promo-2025.-2-copy.jpeg",
-    "scraped_at": "2026-11-16T20:18:40.697586"
+    "scraped_at": "2026-12-01T14:54:01.139715"
+  },
+  {
+    "title": "CHRISTIE DASHIELL SINGS CLASSIC SOUL-JAZZ",
+    "date": "2027-02-04",
+    "time": "7:00 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "CHRISTIE DASHIELL SINGS CLASSIC SOUL-JAZZ"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/christie-dashiell/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/pxkp4sbd/s2627_hero_jhl_christiedashiell.jpg?v=1dd55b35e75d370&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:29.595047"
+  },
+  {
+    "title": "C\u00c9CILE MCLORIN SALVANT",
+    "date": "2027-02-04",
+    "time": "7:30 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "C\u00c9CILE MCLORIN SALVANT"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/cecile-mclorin-salvant/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/cabfwr0q/s2627_hero_ce-cilemclorinsalvant.jpg?rxy=0.5401654904567029,0.44913561171029515&v=1dced27678f6330&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:29.633488"
   },
   {
     "title": "TOWER OF POWER RESIDENCY",
@@ -20669,7 +21949,39 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3010/tower-of-power-2026-18x24.jpg",
-    "scraped_at": "2026-11-16T20:18:40.697601"
+    "scraped_at": "2026-12-01T14:54:01.139737"
+  },
+  {
+    "title": "CHRISTIE DASHIELL SINGS CLASSIC SOUL-JAZZ",
+    "date": "2027-02-05",
+    "time": "7:00 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "CHRISTIE DASHIELL SINGS CLASSIC SOUL-JAZZ"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/christie-dashiell/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/pxkp4sbd/s2627_hero_jhl_christiedashiell.jpg?v=1dd55b35e75d370&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:29.709601"
+  },
+  {
+    "title": "C\u00c9CILE MCLORIN SALVANT",
+    "date": "2027-02-05",
+    "time": "7:30 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "C\u00c9CILE MCLORIN SALVANT"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/cecile-mclorin-salvant/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/cabfwr0q/s2627_hero_ce-cilemclorinsalvant.jpg?rxy=0.5401654904567029,0.44913561171029515&v=1dced27678f6330&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:29.747011"
   },
   {
     "title": "TOWER OF POWER RESIDENCY",
@@ -20685,7 +21997,39 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3010/tower-of-power-2026-18x24.jpg",
-    "scraped_at": "2026-11-16T20:18:40.697614"
+    "scraped_at": "2026-12-01T14:54:01.139758"
+  },
+  {
+    "title": "TELEMAKUS",
+    "date": "2027-02-06",
+    "time": "7:00 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "TELEMAKUS"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/telemakus/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/atdptonp/s2627_hero_jhl_telemakus.jpg?rxy=0.49526257056949907,0.3001197814393258&v=1dd608cadc0e210&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:29.825272"
+  },
+  {
+    "title": "C\u00c9CILE MCLORIN SALVANT",
+    "date": "2027-02-06",
+    "time": "7:30 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "C\u00c9CILE MCLORIN SALVANT"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/cecile-mclorin-salvant/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/cabfwr0q/s2627_hero_ce-cilemclorinsalvant.jpg?rxy=0.5401654904567029,0.44913561171029515&v=1dced27678f6330&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:29.871479"
   },
   {
     "title": "TOWER OF POWER RESIDENCY",
@@ -20701,7 +22045,519 @@
     "status": null,
     "series": null,
     "image_url": "https://yoshis.com/userfiles/events/images/3010/tower-of-power-2026-18x24.jpg",
-    "scraped_at": "2026-11-16T20:18:40.697628"
+    "scraped_at": "2026-12-01T14:54:01.139779"
+  },
+  {
+    "title": "C\u00c9CILE MCLORIN SALVANT",
+    "date": "2027-02-07",
+    "time": "7:00 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "C\u00c9CILE MCLORIN SALVANT"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/cecile-mclorin-salvant/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/cabfwr0q/s2627_hero_ce-cilemclorinsalvant.jpg?rxy=0.5401654904567029,0.44913561171029515&v=1dced27678f6330&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:29.982430"
+  },
+  {
+    "title": "EMBER",
+    "date": "2027-02-07",
+    "time": "6:00 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "EMBER"
+    ],
+    "description": "With Noah Garabedian, Vinnie Sperrazza, Caleb Wheeler Curtis",
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/ember/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/mgbiya3g/s2627_hero_jhl_ember.jpg?v=1dd57e8e1182cb0&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:29.945459"
+  },
+  {
+    "title": "VINCEN GARCIA",
+    "date": "2027-02-11",
+    "time": "7:30 PM",
+    "venue": "Yoshi's",
+    "artists": [
+      "VINCEN GARCIA"
+    ],
+    "description": null,
+    "ticket_url": "https://www.etix.com/ticket/p/59399477/vincen-garcia-thu21127-oakland-yoshis",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://yoshis.com/userfiles/events/images/3098/vincen-garcia--copy.jpeg",
+    "scraped_at": "2026-12-01T14:54:01.139799"
+  },
+  {
+    "title": "TRACY CRUZ",
+    "date": "2027-02-12",
+    "time": "7:00 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "TRACY CRUZ"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/tracy-cruz/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/i2nnl1o0/s2627_hero_tracy_cruz_v2.jpg?rxy=0.48354015879167495,0.17012701043323739&v=1dd62f6378dce20&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:30.056950"
+  },
+  {
+    "title": "KENNY BARRON: SONGBOOK",
+    "date": "2027-02-12",
+    "time": "7:30 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "KENNY BARRON: SONGBOOK"
+    ],
+    "description": "with special guest vocalists",
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/kenny-barron-songbook/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/brrb2myt/s2627_hero_kennybarron.jpg?rxy=0.5251978504943017,0.18037491782872545&v=1dced2779168a20&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:30.095403"
+  },
+  {
+    "title": "TRACY CRUZ",
+    "date": "2027-02-13",
+    "time": "7:00 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "TRACY CRUZ"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/tracy-cruz/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/i2nnl1o0/s2627_hero_tracy_cruz_v2.jpg?rxy=0.48354015879167495,0.17012701043323739&v=1dd62f6378dce20&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:30.179118"
+  },
+  {
+    "title": "KENNY BARRON: SONGBOOK",
+    "date": "2027-02-13",
+    "time": "7:30 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "KENNY BARRON: SONGBOOK"
+    ],
+    "description": "with special guest vocalists",
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/kenny-barron-songbook/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/brrb2myt/s2627_hero_kennybarron.jpg?rxy=0.5251978504943017,0.18037491782872545&v=1dced2779168a20&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:30.217130"
+  },
+  {
+    "title": "ARTURO SANDOVAL",
+    "date": "2027-02-13",
+    "time": "9:30 PM",
+    "venue": "Yoshi's",
+    "artists": [
+      "ARTURO SANDOVAL"
+    ],
+    "description": null,
+    "ticket_url": "https://www.etix.com/ticket/p/42300470/arturo-sandoval-sat21327-oakland-yoshis",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://yoshis.com/userfiles/events/images/3099/arturo-sandoval3-copy.jpeg",
+    "scraped_at": "2026-12-01T14:54:01.139841"
+  },
+  {
+    "title": "KENNY BARRON: SONGBOOK",
+    "date": "2027-02-14",
+    "time": "1:00 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "KENNY BARRON: SONGBOOK"
+    ],
+    "description": "with special guest vocalists",
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/kenny-barron-songbook/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/brrb2myt/s2627_hero_kennybarron.jpg?rxy=0.5251978504943017,0.18037491782872545&v=1dced2779168a20&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:30.292495"
+  },
+  {
+    "title": "ARTURO SANDOVAL",
+    "date": "2027-02-14",
+    "time": "9:00 PM",
+    "venue": "Yoshi's",
+    "artists": [
+      "ARTURO SANDOVAL"
+    ],
+    "description": null,
+    "ticket_url": "https://www.etix.com/ticket/p/34788110/arturo-sandoval-sun21427-oakland-yoshis",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://yoshis.com/userfiles/events/images/3099/arturo-sandoval3-copy.jpeg",
+    "scraped_at": "2026-12-01T14:54:01.139882"
+  },
+  {
+    "title": "CHARLIE HUNTER & ELLA FEINGOLD TRIO",
+    "date": "2027-02-17",
+    "time": "7:30 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "CHARLIE HUNTER & ELLA FEINGOLD TRIO"
+    ],
+    "description": "W/ COREY FONVILLE, DRUMS",
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/charlie-hunter-ella-feingold-trio/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/kyodxird/s2627_hero_charlie_hunter.jpg?rxy=0.488029180888138,0.327077802369691&v=1dcfa609d6ccd30&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:30.335962"
+  },
+  {
+    "title": "MATTHEW WHITAKER",
+    "date": "2027-02-18",
+    "time": "7:30 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "MATTHEW WHITAKER"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/matthew-whitaker/",
+    "price": null,
+    "status": "Member Discount",
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/4a4pafmo/s2627_hero_matthewwhitaker.jpg?rxy=0.6329648582235909,0.29745878447020135&v=1dced27af275450&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:30.371114"
+  },
+  {
+    "title": "MAVIS STAPLES",
+    "date": "2027-02-19",
+    "time": "7:30 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "MAVIS STAPLES"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/mavis-staples/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/1lkft0ha/s2627_hero_mavisstaples.jpg?rxy=0.48628198659205835,0.342695732945317&v=1dced27bfba3030&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:30.444270"
+  },
+  {
+    "title": "EL DAVID AGUILAR",
+    "date": "2027-02-19",
+    "time": "7:00 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "EL DAVID AGUILAR"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/el-david-aguilar/",
+    "price": null,
+    "status": "Members Only Presale",
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/0vlhw2dk/s2627_hero_eldavidaguilar.jpg?rxy=0.5192107945093412,0.29745878447020135&v=1dced2d2daa77d0&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:30.407085"
+  },
+  {
+    "title": "THE AYO BRAME EXPERIENCE",
+    "date": "2027-02-20",
+    "time": "7:00 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "THE AYO BRAME EXPERIENCE"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/the-ayo-brame-experience/",
+    "price": null,
+    "status": "Dance Floor",
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/0pweknen/s2627_hero_jhl_ayobrame.jpg?rxy=0.5356751984679826,0.2495608390259612&v=1dd6b86035f9b90&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:30.600535"
+  },
+  {
+    "title": "FAMILY MATINEE W/ OAKLAND INTERFAITH GOSPEL CHOIR",
+    "date": "2027-02-20",
+    "time": "11:00 AM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "FAMILY MATINEE W/ OAKLAND INTERFAITH GOSPEL CHOIR"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/education/family-matinees/oakland-interfaith-gospel-choir/",
+    "price": null,
+    "status": "Family Matinee",
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/kgfazpfn/s2627_hero_fm_oigc.jpg?rxy=0.4922690425770188,0.21762887539646777&v=1dcf803bde47a90&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:30.562587"
+  },
+  {
+    "title": "MAVIS STAPLES",
+    "date": "2027-02-20",
+    "time": "7:30 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "MAVIS STAPLES"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/mavis-staples/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/1lkft0ha/s2627_hero_mavisstaples.jpg?rxy=0.48628198659205835,0.342695732945317&v=1dced27bfba3030&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:30.637615"
+  },
+  {
+    "title": "WEBOP AT SFJAZZ: GUMBO GROUP",
+    "date": "2027-02-20",
+    "time": "10:00 AM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "WEBOP AT SFJAZZ: GUMBO GROUP"
+    ],
+    "description": "Ages 3.5 - 5",
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/education/webop-at-sfjazz/gumbo-group/",
+    "price": null,
+    "status": "Almost Sold Out",
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/xsidkrtg/s2627_hero_edu_webop-2.jpg?rxy=0.4503596506822952,0.2282728632729656&v=1dcf80aa8bd9370&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:30.528209"
+  },
+  {
+    "title": "OTTMAR LIEBERT & LUNA NEGRA",
+    "date": "2027-02-20",
+    "time": "7:30 PM",
+    "venue": "Yoshi's",
+    "artists": [
+      "OTTMAR LIEBERT & LUNA NEGRA"
+    ],
+    "description": null,
+    "ticket_url": "https://www.etix.com/ticket/p/78369028/ottmar-liebert-luna-negra-sat22027-oakland-yoshis",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://yoshis.com/userfiles/events/images/3085/ottmar-liebert-copy.jpeg",
+    "scraped_at": "2026-12-01T14:54:01.139936"
+  },
+  {
+    "title": "THE AYO BRAME EXPERIENCE",
+    "date": "2027-02-21",
+    "time": "6:00 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "THE AYO BRAME EXPERIENCE"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/the-ayo-brame-experience/",
+    "price": null,
+    "status": "Dance Floor",
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/0pweknen/s2627_hero_jhl_ayobrame.jpg?rxy=0.5356751984679826,0.2495608390259612&v=1dd6b86035f9b90&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:30.708554"
+  },
+  {
+    "title": "MAVIS STAPLES",
+    "date": "2027-02-21",
+    "time": "7:00 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "MAVIS STAPLES"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/mavis-staples/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/1lkft0ha/s2627_hero_mavisstaples.jpg?rxy=0.48628198659205835,0.342695732945317&v=1dced27bfba3030&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:30.746719"
+  },
+  {
+    "title": "TERRY STEELE SINGS LUTHER VANDROSS",
+    "date": "2027-02-21",
+    "time": "7:00 PM",
+    "venue": "Yoshi's",
+    "artists": [
+      "TERRY STEELE SINGS LUTHER VANDROSS"
+    ],
+    "description": null,
+    "ticket_url": "https://www.etix.com/ticket/p/38349911/terry-steele-sings-luther-vandross-sun22127-oakland-yoshis",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://yoshis.com/userfiles/events/images/3084/terry-steele-copy.jpeg",
+    "scraped_at": "2026-12-01T14:54:01.139958"
+  },
+  {
+    "title": "SFJAM: FREE COMMUNITY JAM SESSION: JAZZ TO HIP-HOP",
+    "date": "2027-02-22",
+    "time": "7:00 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "SFJAM: FREE COMMUNITY JAM SESSION: JAZZ TO HIP-HOP"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/education/sfjam/jazz-to-hip-hop-kev-choice/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/lorfghpu/s12_edu_meganav_sfjam.jpg?v=1dc4f2407b21300&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:30.819005"
+  },
+  {
+    "title": "ZOHAR & ADAM",
+    "date": "2027-02-25",
+    "time": "7:00 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "ZOHAR & ADAM"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/zohar-and-adam/",
+    "price": null,
+    "status": "Dance Floor",
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/dwid5fgj/s2627_hero_jhl_zoharadam.jpg?rxy=0.5132237385243806,0.21230688145821885&v=1dd6b871564d6b0&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:30.891965"
+  },
+  {
+    "title": "OPEN SOUNDCHECK: BILLY CHILDS",
+    "date": "2027-02-25",
+    "time": "4:30 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "OPEN SOUNDCHECK: BILLY CHILDS"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/open-soundcheck-billy-childs/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/ywnpm2pe/s2627_hero_billychilds.jpg?rxy=0.6105133982799891,0.4677625904941663&v=1dced27cfd39650&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:30.857963"
+  },
+  {
+    "title": "BILLY CHILDS QUARTET",
+    "date": "2027-02-25",
+    "time": "7:30 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "BILLY CHILDS QUARTET"
+    ],
+    "description": "70th Birthday Celebration",
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/billy-childs-quartet/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/ywnpm2pe/s2627_hero_billychilds.jpg?rxy=0.6105133982799891,0.4677625904941663&v=1dced27cfd39650&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:30.930670"
+  },
+  {
+    "title": "LABRATS PLAY J DILLA",
+    "date": "2027-02-26",
+    "time": "7:00 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "LABRATS PLAY J DILLA"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/labrats-play-j-dilla/",
+    "price": null,
+    "status": "Dance Floor",
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/nrddq5ah/s2627_hero_jhl_labrats.jpg?rxy=0.5147205025206207,0.2495608390259612&v=1dd6b8a09e14500&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:31.011258"
+  },
+  {
+    "title": "KANDACE SPRINGS",
+    "date": "2027-02-26",
+    "time": "7:30 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "KANDACE SPRINGS"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/kandace-springs/",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/jwsf1kvl/s2627_hero_kandacesprings.jpg?v=1dce77de9389500&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:31.047369"
+  },
+  {
+    "title": "AMANDA MAGA\u00d1A",
+    "date": "2027-02-27",
+    "time": "7:00 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "AMANDA MAGA\u00d1A"
+    ],
+    "description": "Music of Bj\u00f6rk Re-Imagined",
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/amanda-magana/",
+    "price": null,
+    "status": "Dance Floor",
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/etioo4ad/s2627_hero_jhl_amandamagan-a.jpg?rxy=0.50573991854318,0.342695732945317&v=1dd6bafe1756940&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:31.155363"
+  },
+  {
+    "title": "TYREEK MCDOLE / ISAIAH COLLIER",
+    "date": "2027-02-27",
+    "time": "7:00 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "TYREEK MCDOLE / ISAIAH COLLIER"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/tyreek-mcdole-isaiah-collier/",
+    "price": null,
+    "status": "Member Discount",
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/5p4pdr3v/s2627_hero_isaiahcollier-tyreekmcdole.jpg?rxy=0.5371719624642227,0.35333972082181486&v=1dced2840095360&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:31.119709"
+  },
+  {
+    "title": "MADS TOLLING FEAT. KENNY WASHINGTON & TONY LINDSAY",
+    "date": "2027-02-27",
+    "time": "9:30 PM",
+    "venue": "Yoshi's",
+    "artists": [
+      "MADS TOLLING FEAT. KENNY WASHINGTON & TONY LINDSAY"
+    ],
+    "description": null,
+    "ticket_url": "https://www.etix.com/ticket/p/73871165/mads-tolling-sat22727-oakland-yoshis",
+    "price": null,
+    "status": null,
+    "series": null,
+    "image_url": "https://yoshis.com/userfiles/events/images/3103/mads-tolling-kenny-washington-tony-lindsay-copy.jpg",
+    "scraped_at": "2026-12-01T14:54:01.140000"
+  },
+  {
+    "title": "SPARKLMAMI",
+    "date": "2027-02-28",
+    "time": "6:00 PM",
+    "venue": "SFJAZZ Center",
+    "artists": [
+      "SPARKLMAMI"
+    ],
+    "description": null,
+    "ticket_url": "https://www.sfjazz.org/tickets/productions/26-27/sparklmami/",
+    "price": null,
+    "status": "Dance Floor",
+    "series": null,
+    "image_url": "https://www.sfjazz.org/media/415j3x4v/s2627_hero_jhl_sparklmami.jpg?rxy=0.5326816704755023,0.18569691176697434&v=1dd6bb0d7781450&width=720&height=405&mode=crop&quality=70",
+    "scraped_at": "2026-12-01T14:53:31.223567"
   },
   {
     "title": "SMOKEHOUSE",
@@ -20733,7 +22589,7 @@
     "status": null,
     "series": null,
     "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/02/Screenshot-2026-02-28-at-11.09.09-AM.png?resize=650%2C701&ssl=1",
-    "scraped_at": "2026-11-16T20:18:30.196905"
+    "scraped_at": "2026-12-01T14:53:51.924419"
   },
   {
     "title": "DR. PROF. LEONARD KING & GERARD GIBBS \u2018Groovin\u2019 In From Detroit\u2019 feat.Howard Wiley",
@@ -20814,6 +22670,38 @@
     "series": null,
     "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2025/05/Marcus-Shelby.jpg?resize=195%2C183&ssl=1",
     "scraped_at": "2026-07-04T02:30:18.614565"
+  },
+  {
+    "title": "John Santos Sextet",
+    "date": "2027-03-19",
+    "time": null,
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "John Santos Sextet"
+    ],
+    "description": "Friday, December 18, 2026 @ 7pm",
+    "ticket_url": "https://keysjazzbistro.com/event/john-santos-sextet/",
+    "price": "$45",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/11/JS-tumbando-Yoshis-5_3_24_-Tom-Ehrlich.png?resize=650%2C563&ssl=1",
+    "scraped_at": "2026-12-01T14:53:52.156654"
+  },
+  {
+    "title": "Roberta Donnay & the Prohibition Mob **Prohibition Holiday Party**",
+    "date": "2027-03-19",
+    "time": null,
+    "venue": "Keys Jazz Bistro",
+    "artists": [
+      "Roberta Donnay & the Prohibition Mob **Prohibition Holiday Party**"
+    ],
+    "description": null,
+    "ticket_url": "https://keysjazzbistro.com/event/roberta-donnay-the-prohibition-mobprohibition-holiday-party/",
+    "price": "$40",
+    "status": null,
+    "series": null,
+    "image_url": "https://i0.wp.com/keysjazzbistro.com/wp-content/uploads/2026/11/r-donnay-flask.jpeg?resize=650%2C812&ssl=1",
+    "scraped_at": "2026-12-01T14:53:52.376107"
   },
   {
     "title": "Frank Martin/Michael O\u2019Neill Quartet",
